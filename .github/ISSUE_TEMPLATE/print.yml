@@ -1,0 +1,41 @@
+name: I printed a figure
+description: Good or bad, every print helps. No limit of the app's checks has been confirmed by prints yet.
+labels: [print report]
+body:
+  - type: markdown
+    attributes:
+      value: You can write in English or German. Everybody can read this, so please leave out names and photos of people.
+  - type: upload
+    id: photos
+    attributes:
+      label: Photo of the print
+      description: If you like, from the front and of what broke. A photo from your phone may contain the place where it was taken. A screenshot of the photo doesn't.
+  - type: input
+    id: printer
+    attributes:
+      label: Printer, or print service
+      placeholder: Bambu Lab A1, 0.4 mm nozzle
+    validations:
+      required: true
+  - type: input
+    id: figure
+    attributes:
+      label: Material, height and colours
+      placeholder: PLA, 70 mm, one colour
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: How did it turn out?
+      options:
+        - All of it is there
+        - Something broke or is missing
+        - The print failed
+    validations:
+      required: true
+  - type: textarea
+    id: places
+    attributes:
+      label: What broke, and had the app warned you about that place?
+      description: Also helpful, if you know it, is how thick that place was and whether you printed with supports.
