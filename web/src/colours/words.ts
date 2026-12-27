@@ -14,9 +14,9 @@ export function lookOf({ chosen_colours, recipe }: Pick<ProjectFacts, "chosen_co
 export const nameOf = ({ name, number }: NamedColour, { colours }: Texts) =>
   number > 1 ? `${colours.names[name]} ${number}` : colours.names[name]
 
-/** The same within a sentence, where English writes it small. */
+/** The same within a sentence, where only German writes it large. */
 export const nameWithin = (colour: NamedColour, t: Texts) =>
-  t.language === "en" ? nameOf(colour, t).toLowerCase() : nameOf(colour, t)
+  t.language === "de" ? nameOf(colour, t) : nameOf(colour, t).toLowerCase()
 
 /**
  * The filaments with their numbers: "1 any colour, 2 Black". A single one needs no number. In full colour, where the colours

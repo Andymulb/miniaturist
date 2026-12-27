@@ -25,12 +25,12 @@ export const seenFigure = ({ facts, scene }: Pick<Bench, "facts" | "scene">): st
 const seenColours = ({ facts, scene }: Pick<Bench, "facts" | "scene">): string | undefined =>
   (scene?.view === "figure" ? scene.colours : facts.colours?.id) ?? undefined
 
-/** What the operation "export" gets. The picture for approval speaks the language of the page. */
+/** What the operation "export" gets. The picture for approval only speaks English and German. */
 export const exportOf = (bench: Pick<Bench, "facts" | "scene">, { language }: Pick<Texts, "language">) => ({
   figure: seenFigure(bench),
   colours: seenColours(bench),
   open_in_slicer: opensSlicer(bench.facts.recipe.method),
-  language,
+  language: language === "de" ? ("de" as const) : ("en" as const),
 })
 
 export type Kind = "3mf" | "zip" | "stl" | "png"
