@@ -6,21 +6,28 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
     <meta name="color-scheme" content="light dark" />
-    <title>Miniaturist: 3D figures from photos, measured or marked as a guess</title>
+    <title>Miniaturist: turn one photo into a 3D figure to print, on your Mac</title>
     <meta
       name="description"
-      content="Free app for the Mac that turns photos into 3D figures and checks whether they can be printed. Unfinished, open source."
+      content="Free, open-source app for the Mac. It compares the figure with your photo, shows where it may be too thin to print, and can strengthen it there."
     />
     <link rel="canonical" href="https://andymulb.github.io/miniaturist/" />
     <link rel="alternate" hreflang="en" href="https://andymulb.github.io/miniaturist/" />
     <link rel="alternate" hreflang="de" href="https://andymulb.github.io/miniaturist/de/" />
-    <meta property="og:title" content="Miniaturist" />
-    <meta property="og:description" content="Turns photos into 3D figures and checks whether they can be printed." />
+    <link rel="alternate" hreflang="x-default" href="https://andymulb.github.io/miniaturist/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://andymulb.github.io/miniaturist/" />
+    <meta property="og:site_name" content="Miniaturist" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:title" content="Turn one photo into a 3D figure to print" />
+    <meta property="og:description" content="On your own Mac, free and open source. Measured, or marked as a guess." />
     <meta property="og:image" content="https://andymulb.github.io/miniaturist/share.jpg" />
+    <meta property="og:image:alt" content="A photo of a brown horse and the 3D figure that AI made from it, in full colour and in three filaments, as the app shows them. Not printed." />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="./assets/icon-CBe9wV3o.svg" type="image/svg+xml" />
     <script src="./live.js"></script>
     <script type="module" crossorigin src="./assets/example-BfmkSwoH.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/page-DZyQqJl-.css">
+    <link rel="stylesheet" crossorigin href="./assets/page-Mreag28c.css">
   </head>
   <body>
     <a class="skip" href="#content">Skip to the content</a>
@@ -37,11 +44,12 @@
 
     <main id="content">
       <section class="hero">
-        <h1><span class="sure">Measured</span>, or marked as a <span class="guess">guess</span></h1>
+        <h1>Turn one photo into a 3D figure to print</h1>
         <div>
           <p>
-            Miniaturist turns photos into 3D figures and checks whether they can be printed, on your own Mac. Free and open
-            source.
+            <strong><span class="sure">Measured</span>, or marked as a <span class="guess">guess</span>:</strong> Miniaturist
+            compares the figure with your photo, shows where it may be too thin to print, and can strengthen it there. On your own
+            Mac, free and open source.
           </p>
           <p class="links">
             <a class="button" href="#install">Install it</a>
@@ -55,6 +63,10 @@
 
         <div class="room">
           <div class="stage" data-label="The horse as a 3D figure. Arrow keys turn it, plus and minus zoom."></div>
+          <button type="button" class="pane result in-photo" data-go="colours">
+            <img src="./assets/full-D5lNCPKr.jpg" width="1200" height="800" alt="" />
+            AI result
+          </button>
           <p class="pane note" role="status" hidden>
             <span class="in-model">The photo doesn’t show this side. Its shape is a guess.</span>
             <span class="in-colours">The photo doesn’t show this side. Its colours are a guess.</span>
@@ -200,7 +212,7 @@
             <li><strong>Make people lifelike.</strong> Faces keep their main features, and fingers grow together.</li>
             <li><strong>Print soft fur in a few filaments.</strong> It gets patchy.</li>
             <li>
-              <strong>Take nude photos.</strong> A small check refuses photos that seem to show nudity. There is no switch for it.
+              <strong>Accept nude photos.</strong> A small check refuses photos that seem to show nudity. There is no switch for it.
             </li>
           </ul>
         </section>
