@@ -1,4 +1,5 @@
 Miniaturist, https://github.com/Andymulb/miniaturist, Apache License 2.0. Its name and logo are not part of it.
+The photos, the figures made from them and the films are not part of it either. Their licences are in its README, under "Licence and pictures".
 
 # Licenses
 
