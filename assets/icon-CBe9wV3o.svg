@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .letter { fill: #0f1a1f }
+    .ruler { fill: #00727f }
+    @media (prefers-color-scheme: dark) {
+      .letter { fill: #edf3f5 }
+      .ruler { fill: #46c7d6 }
+    }
+    /* At 16 and 32 pixels all edges are sharp. At 20 and 24, this makes at least the outer ones sharp. */
+    path { transform-origin: center }
+    @media (width: 20px) { path { transform: scale(1.0286) } }
+    @media (width: 24px) { path { transform: scale(1.0476) } }
+  </style>
+  <path class="letter" d="M44 4H60V60H44V28L32 44 20 28V4L32 20Z" />
+  <path class="ruler" d="M4 4H20V60H4V52H12V48H4V44H8V40H4V36H12V32H4V28H8V24H4V20H12V16H4Z" />
+</svg>
