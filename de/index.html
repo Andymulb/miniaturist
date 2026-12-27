@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="de">
   <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; font-src &#39;self&#39;; connect-src &#39;self&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; media-src &#39;self&#39;; font-src &#39;self&#39;; connect-src &#39;self&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
 
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
@@ -22,12 +22,12 @@
     <meta property="og:title" content="Aus einem Foto eine 3D-Figur zum Drucken" />
     <meta property="og:description" content="Auf deinem eigenen Mac, kostenlos und quelloffen. Gemessen oder als Vermutung markiert." />
     <meta property="og:image" content="https://andymulb.github.io/miniaturist/share.jpg" />
-    <meta property="og:image:alt" content="Das Foto eines braunen Pferds und die 3D-Figur, die eine KI daraus gemacht hat, in Vollfarbe und in drei Filamenten, wie die App sie zeigt. Nicht gedruckt." />
+    <meta property="og:image:alt" content="Das Foto eines braunen Pferds und die 3D-Figur, die eine KI daraus gemacht hat, in Vollfarbe und in drei Filamenten, wie die App sie zeigt." />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="../assets/icon-CBe9wV3o.svg" type="image/svg+xml" />
     <script src="../live.js"></script>
     <script type="module" crossorigin src="../assets/example-BfmkSwoH.js"></script>
-    <link rel="stylesheet" crossorigin href="../assets/page-Mreag28c.css">
+    <link rel="stylesheet" crossorigin href="../assets/page-CSlKO5l-.css">
   </head>
   <body>
     <a class="skip" href="#content">Zum Inhalt</a>
@@ -53,7 +53,7 @@
           </p>
           <p class="links">
             <a class="button" href="#install">Installieren</a>
-            <a href="#unfinished">Unfertig: In Farbe ist noch nichts gedruckt</a>
+            <a href="#film">Film ansehen</a>
           </p>
         </div>
       </section>
@@ -136,7 +136,7 @@
               <p class="lead">Lässt sie sich drucken?</p>
               <div class="is-weak">
                 <p class="answer warn">2 Beine, 2,2 bis 2,4&nbsp;mm dick</p>
-                <p>2,5&nbsp;mm wären sicherer. Auf ±0,2&nbsp;mm genau gemessen. Die 2,5&nbsp;mm sind eine Faustregel, die noch kein Druck von uns bestätigt hat.</p>
+                <p>2,5&nbsp;mm wären sicherer. Auf ±0,2&nbsp;mm genau gemessen. Die 2,5&nbsp;mm sind eine Faustregel.</p>
                 <button type="button" class="next plain live-only" id="strengthen">Beide Stellen verstärken</button>
               </div>
               <div class="is-strong">
@@ -183,15 +183,21 @@
         <p class="source">
           Von KI gemacht aus diesem Foto:
           <a href="https://commons.wikimedia.org/wiki/File%3AHorse_posing_in_the_grass.jpg">Horse posing in the grass</a>,
-          Wikimedia Commons, CC0. Alles hier kommt aus der App und wurde für diese Seite verkleinert. Von Hand gewählt: der Entwurf, die Höhe von 60&nbsp;mm und der Name. Nicht gedruckt.
+          Wikimedia Commons, CC0. Alles hier kommt aus der App und wurde für diese Seite verkleinert. Von Hand gewählt: der Entwurf, die Höhe von 60&nbsp;mm und der Name.
         </p>
       </section>
 
+      <section id="film" class="film" aria-labelledby="film-title">
+        <h2 id="film-title">Die App in zwei Minuten</h2>
+        <video controls playsinline preload="none" width="1920" height="1080" poster="../film/poster-de.jpg" src="../film/miniaturist-de.mp4" aria-label="Film der App: Aus dem Foto eines Pferds wird eine Figur mit Sockel und Name, fertig zum Drucken. Die Schritte sind die des Beispiels oben."></video>
+        <p class="source">Ohne Ton, mit Text im Bild. Wartezeiten sind gekürzt. Er lädt erst, wenn du ihn startest.</p>
+      </section>
+
       <div class="more">
-        <section id="unfinished" class="notice">
-          <h2>Neu und unfertig</h2>
+        <section class="notice">
+          <h2>Neu</h2>
           <p>
-            Der ganze Weg funktioniert, vom Foto bis zur Druckdatei. Aber <strong>bisher sind Figuren nur in einer Farbe gedruckt, noch keine in mehreren, und keine Grenze der Prüfungen ist durch einen echten Druck bestätigt.</strong> Wenn du eine Figur druckst,
+            Der ganze Weg funktioniert, vom Foto bis zur Druckdatei. Die Grenzwerte der Prüfungen sind Faustregeln. Wenn du eine Figur druckst,
             <a href="https://github.com/Andymulb/miniaturist/issues/new/choose">erzähl uns, wie es war</a>.
           </p>
         </section>

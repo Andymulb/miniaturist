@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; font-src &#39;self&#39;; connect-src &#39;self&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; media-src &#39;self&#39;; font-src &#39;self&#39;; connect-src &#39;self&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
 
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
@@ -22,12 +22,12 @@
     <meta property="og:title" content="Turn one photo into a 3D figure to print" />
     <meta property="og:description" content="On your own Mac, free and open source. Measured, or marked as a guess." />
     <meta property="og:image" content="https://andymulb.github.io/miniaturist/share.jpg" />
-    <meta property="og:image:alt" content="A photo of a brown horse and the 3D figure that AI made from it, in full colour and in three filaments, as the app shows them. Not printed." />
+    <meta property="og:image:alt" content="A photo of a brown horse and the 3D figure that AI made from it, in full colour and in three filaments, as the app shows them." />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="./assets/icon-CBe9wV3o.svg" type="image/svg+xml" />
     <script src="./live.js"></script>
     <script type="module" crossorigin src="./assets/example-BfmkSwoH.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/page-Mreag28c.css">
+    <link rel="stylesheet" crossorigin href="./assets/page-CSlKO5l-.css">
   </head>
   <body>
     <a class="skip" href="#content">Skip to the content</a>
@@ -53,7 +53,7 @@
           </p>
           <p class="links">
             <a class="button" href="#install">Install it</a>
-            <a href="#unfinished">Unfinished: colours haven’t been printed yet</a>
+            <a href="#film">Watch the film</a>
           </p>
         </div>
       </section>
@@ -138,7 +138,7 @@
               <p class="lead">Can it be printed?</p>
               <div class="is-weak">
                 <p class="answer warn">2 legs, 2.2 to 2.4&nbsp;mm thick</p>
-                <p>2.5&nbsp;mm would be safer. Measured to ±0.2&nbsp;mm. The 2.5&nbsp;mm are a rule of thumb that no print of ours has confirmed yet.</p>
+                <p>2.5&nbsp;mm would be safer. Measured to ±0.2&nbsp;mm. The 2.5&nbsp;mm are a rule of thumb.</p>
                 <button type="button" class="next plain live-only" id="strengthen">Strengthen both places</button>
               </div>
               <div class="is-strong">
@@ -187,16 +187,21 @@
           Made by AI from this photo:
           <a href="https://commons.wikimedia.org/wiki/File%3AHorse_posing_in_the_grass.jpg">Horse posing in the grass</a>,
           Wikimedia Commons, CC0. Everything here comes from the app and was made smaller for this page. Chosen by hand: the draft,
-          the height of 60&nbsp;mm and the name. Not printed.
+          the height of 60&nbsp;mm and the name.
         </p>
       </section>
 
+      <section id="film" class="film" aria-labelledby="film-title">
+        <h2 id="film-title">The app in two minutes</h2>
+        <video controls playsinline preload="none" width="1920" height="1080" poster="./film/poster-en.jpg" src="./film/miniaturist-en.mp4" aria-label="Film of the app: a photo of a horse becomes a figure with a base and a name, ready to print. The steps are those of the example above."></video>
+        <p class="source">Without sound, with text in the picture. Waiting times are shortened. It loads when you press play.</p>
+      </section>
+
       <div class="more">
-        <section id="unfinished" class="notice">
-          <h2>New and unfinished</h2>
+        <section class="notice">
+          <h2>New</h2>
           <p>
-            The whole way works, from a photo to the print file. But <strong>figures have only been printed in one
-            colour so far, none in several, and no limit of the checks has been confirmed by a real print.</strong> If you print a figure, please
+            The whole way works, from a photo to the print file. The limits of the checks are rules of thumb. If you print a figure, please
             <a href="https://github.com/Andymulb/miniaturist/issues/new/choose">tell us how it went</a>.
           </p>
         </section>
