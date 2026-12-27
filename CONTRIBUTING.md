@@ -1,10 +1,10 @@
 # Helping
 
-**Welcome at any time, without asking first:** reports of faults, results of prints (failed ones too), translations, and small corrections such as a typo or a broken link. [Tell us](https://github.com/Andymulb/miniaturist/issues/new/choose), in English or German. Everybody can read it, so leave out photos of people and anything private.
+**Welcome at any time, without asking first:** reports of faults, results of prints (failed ones too), translations, and small corrections such as a typo or a broken link. [Tell us](https://github.com/Andymulb/miniaturist/issues/new/choose), in English or German. Small corrections can come as a pull request right away. Everybody can read it, so leave out photos of people and anything private.
 
 **What helps most now** is in the [open issues](https://github.com/Andymulb/miniaturist/issues), above all a try on a Mac with 16 GB, and prints.
 
-**Other code only after a yes.** First describe your idea in a blank issue. Miniaturist should stay simple, so the answer can also be no. Issues marked "help wanted" have the yes already: write there that you are taking it. You may use AI, but you have to understand the code, answer questions about it yourself and be responsible for it.
+**Other code only after a yes.** First describe your idea in a blank issue. Miniaturist should stay simple, so the answer can also be no. If an issue marked "help wanted" asks for code, it has the yes already: write there that you are taking it. You may use AI, but you have to understand the code, answer questions about it yourself and be responsible for it.
 
 This is a private project in my spare time, so an answer can take some days.
 
@@ -30,7 +30,10 @@ All texts of the app are in `web/src/texts`, about 700 short ones. You need Node
 
 1. Copy the folder `en`, for example to `fr`.
 2. Add the language to `web/src/texts/index.ts` in three places: the import, `LANGUAGES` and `LANGUAGE_NAMES`.
-3. Translate what stands between quotation marks. Leave `${...}` as it is, and address people informally.
+3. Translate the words between quotation marks and backticks, also those inside `${...}`, such as `"1 problem"`. Leave names such as `${mm}` and everything before a colon, such as `"close-hole":`, as they are. Address people informally.
 4. Run `cd web && npm ci && npm test && npm run build`. The test names every longer text that is still in English.
+5. Send it as a pull request. If you don't use git, attach the folder as a ZIP to a blank issue.
+
+To see your texts in the app, you need a Mac with Miniaturist: [web/README.md](web/README.md) says how. Without one, send them anyway, and I'll look.
 
 The typeface covers the languages of Western Europe. For others, ask first.
