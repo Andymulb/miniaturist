@@ -59,7 +59,7 @@ The program compares outlines. So one photo says nothing about depth, nor about 
 
 ## Photos of people
 
-We took five well-known portraits the whole way, but printed none. Faces keep their main features and don't become lifelike, fingers grow together, and of glasses only a ridge stays. A bust shows more of a face than a standing figure. In 7 of 21 drafts something was badly wrong, such as a missing back, so look from behind.
+We took five well-known portraits the whole way. Faces keep their main features and don't become lifelike, fingers grow together, and of glasses only a ridge stays. A bust shows more of a face than a standing figure. In 7 of 21 drafts something was badly wrong, such as a missing back, so look from behind.
 
 The check for nudity refused none of 52 harmless photos of people, 18 of them in swimwear or bare-chested. But it refused one of three drawings, although the woman in it was fully clothed.
 

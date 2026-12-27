@@ -9,17 +9,17 @@
 
 ![A photo of a brown horse, the figure of it in full colour, and the same figure in brown, black and beige filament](assets/pictures/horse.jpg)
 
-*Left the photo, then the figure in full colour and in three filaments, as the app shows them. Made by AI from this one photo. Not printed.*
+*Left the photo, then the figure in full colour and in three filaments, as the app shows them. Made by AI from this one photo.*
 
 **Measured, or marked as a guess.** Miniaturist compares every figure with the photo, shows where it may be too thin to print, and can strengthen it there. What it can't measure, it marks as a guess. You print in one colour, in up to 4 filaments, or in full colour through a print service.
 
-[Turn the example around in your browser](https://andymulb.github.io/miniaturist/) · [Install it](#install-it) · [Deutsch](https://andymulb.github.io/miniaturist/de/) · [Legal notice (Impressum)](https://andymulb.github.io/miniaturist/legal.html)
+[Watch the film (2 minutes)](https://andymulb.github.io/miniaturist/#film) · [Turn the example around in your browser](https://andymulb.github.io/miniaturist/) · [Install it](#install-it) · [Deutsch](https://andymulb.github.io/miniaturist/de/) · [Legal notice (Impressum)](https://andymulb.github.io/miniaturist/legal.html)
 
 ![The app shows a deer with rings around its thin legs and antlers, and asks about 5.2 mm that the photo doesn't show](assets/pictures/check.jpg)
 
 *A deer, also made by AI from one photo. What could break has a ring. What the photo doesn't settle has a question mark.*
 
-> **Unfinished.** The whole way works, from a photo to the print file. But figures have only been printed in one colour so far, none in several, and no limit of the checks has been confirmed by a real print. If you print a figure, please [tell us how it went](https://github.com/Andymulb/miniaturist/issues/new/choose).
+> **New.** The whole way works, from a photo to the print file. The limits of the checks are rules of thumb. If you print a figure, please [tell us how it went](https://github.com/Andymulb/miniaturist/issues/new/choose).
 
 ## What you need
 

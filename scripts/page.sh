@@ -31,9 +31,10 @@ fi
 if grep -rnE '(src|srcset)="(https?:)?//|url\("?(https?:)?//|@import "?http' site/dist --include='*.html' --include='*.css'; then
     stop "The page may load nothing from other servers."
 fi
-size=$(du -sk site/dist | cut -f1)
+# The films load only when somebody starts them.
+size=$(($(du -sk site/dist | cut -f1) - $(du -sk site/dist/film | cut -f1)))
 [ "$size" -le 6144 ] || stop "The page has $size kB. More than 6 MB are too many for a phone."
 # GitHub should serve the files as they are.
 touch site/dist/.nojekyll
 
-echo "The page is in $PWD/site/dist, $size kB. Look at it: cd web && npx vite preview --config site.config.ts"
+echo "The page is in $PWD/site/dist, $size kB without the films. Look at it: cd web && npx vite preview --config site.config.ts"

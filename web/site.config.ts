@@ -7,7 +7,7 @@ const SITE = join(import.meta.dirname, "../site")
 
 /** Nothing on the page may come from another server, and it sends nothing anywhere. */
 const POLICY =
-  "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"
+  "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'"
 
 /** Who is responsible for the page. This file isn't part of the repository, so that no address stays in its history. */
 const NOTICE = join(SITE, "../private/legal-notice.txt")

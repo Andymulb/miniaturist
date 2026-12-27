@@ -1,5 +1,5 @@
 name: I printed a figure
-description: Good or bad, every print helps. No limit of the app's checks has been confirmed by prints yet.
+description: Good or bad, every print helps. The limits of the app's checks are rules of thumb, and prints make them better.
 labels: [print report]
 body:
   - type: markdown

@@ -413,7 +413,7 @@ impl Default for Base {
 }
 
 impl Method {
-    /// What this method can do. These are rules of thumb that no test print has confirmed: for filament what usually works
+    /// What this method can do. These are rules of thumb: for filament what usually works
     /// with such a nozzle, for a print service what several of them asked for on their web pages in December 2026.
     pub fn limits(self) -> Limits {
         match self {

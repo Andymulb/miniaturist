@@ -175,7 +175,6 @@ h1 {
   align-items: center;
   min-height: 2.75rem;
   font-size: 0.9375rem;
-  color: var(--warning);
 }
 
 .button,
@@ -284,6 +283,22 @@ h1 {
 
 .answer.warn::before {
   border-color: var(--warning);
+}
+
+.film {
+  padding-top: 2.5rem;
+}
+
+.film h2 {
+  margin-bottom: 0.75rem;
+}
+
+.film video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
 }
 
 .source {
@@ -699,7 +714,7 @@ fieldset input:focus-visible + span {
   }
 
   .live .example > h2,
-  .live .source {
+  .live .example .source {
     margin-inline: 1.25rem;
   }
 
@@ -796,7 +811,7 @@ fieldset input:focus-visible + span {
   }
 
   .live .example > h2,
-  .live .source {
+  .live .example .source {
     grid-column: 1 / -1;
   }
 
