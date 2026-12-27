@@ -50,21 +50,23 @@ for (const [path, language] of [["", "en"], ["de/", "de"]]) {
 // The photo beside what the app shows. The words keep anybody from taking a picture of the screen for a print.
 const page = await browser.newPage({ viewport: { width: 1280, height: 640 }, colorScheme: "light" })
 await page.goto(server.resolvedUrls!.local[0])
-const three = `data:image/jpeg;base64,${readFileSync(join(SITE, "../assets/pictures/horse.jpg"), "base64")}`
+const three = `data:image/jpeg;base64,${readFileSync(join(SITE, "../assets/pictures/penguin.jpg"), "base64")}`
 await page.evaluate((three) => {
   const logo = document.querySelector(".bar svg")!.outerHTML
   document.body.innerHTML = `<img src="${three}" alt="">
     ${["Photo", "Made by AI, on the screen", "The same in 3 filaments"].map((it) => `<b>${it}</b>`).join("")}
     <h1>Turn one photo into a 3D figure to print</h1><p>On your own Mac. Free and open source.</p>
-    <div class="name">${logo} Miniaturist</div>`
+    <div class="name">${logo} Miniaturist</div>
+    <small>Photo: Gordon Leggett / Wikimedia Commons, CC BY-SA 4.0. This picture: same licence.</small>`
 }, three)
 await page.addStyleTag({
   content: `body { position: relative; margin: 0; padding: 0; height: 640px; overflow: hidden }
     img { display: block; width: 1280px; height: 427px }
     b { position: absolute; top: 371px; padding: 4px 12px; border-radius: 8px; font-size: 28px; font-weight: 500; background: var(--background) }
     b:nth-of-type(1) { left: 16px } b:nth-of-type(2) { left: 443px } b:nth-of-type(3) { left: 869px }
-    h1 { position: absolute; left: 48px; top: 478px; font-size: 42px } p { position: absolute; left: 48px; top: 545px; font-size: 27px }
-    .name { position: absolute; right: 48px; top: 502px; font-size: 32px; display: flex; align-items: center; gap: 14px } .name svg { width: 52px; height: 52px }`,
+    h1 { position: absolute; left: 48px; top: 462px; font-size: 42px } p { position: absolute; left: 48px; top: 529px; font-size: 27px }
+    .name { position: absolute; right: 48px; top: 486px; font-size: 32px; display: flex; align-items: center; gap: 14px } .name svg { width: 52px; height: 52px }
+    small { position: absolute; left: 48px; top: 604px; font-size: 16px; color: var(--muted-foreground) }`,
 })
 await page.evaluate(() => document.fonts.ready)
 await page.waitForTimeout(500)

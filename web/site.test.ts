@@ -24,23 +24,22 @@ test.each([
   ["en", "en-GB"],
   ["de", "de"],
 ] as const)("the numbers in the text are those of the example (%s)", (language, locale) => {
-  const { mm, percent, number } = formats(locale)
+  const { mm, percent } = formats(locale)
   const text = pages[language].replaceAll("&nbsp;", "\u00a0")
   const { photo, check, from_photo, height_mm, few } = facts
-  const thin = check.problems.map((problem) => problem.diameter_mm).sort()
+  const [leg, ...parts] = check.problems
   for (const said of [
     mm(height_mm),
     mm(photo.error_mm),
     `±${mm(check.accuracy_mm)}`,
     mm(check.thinnest_after_mm),
-    mm(thin[1]),
-    number(thin[0]),
+    mm(leg.diameter_mm!),
     percent(from_photo.shows!),
     String(few.cost.changes),
   ]) {
     expect(text).toContain(said)
   }
-  expect(thin).toHaveLength(2)
+  expect(parts).toHaveLength(3)
   expect(few.filaments).toHaveLength(3)
 })
 

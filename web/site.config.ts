@@ -33,7 +33,7 @@ function finish(): Plugin {
     closeBundle() {
       const libraries = readFileSync(join(SITE, "dist/licences.txt"), "utf8")
       const rubik = readFileSync(join(SITE, "../assets/fonts/rubik/OFL.txt"), "utf8")
-      const own = "Miniaturist, https://github.com/Andymulb/miniaturist, Apache License 2.0. Its name and logo are not part of it.\n"
+      const own = "Miniaturist, https://github.com/Andymulb/miniaturist, Apache License 2.0. Its name and logo are not part of it.\nThe photos, the figures made from them and the films are not part of it either. Their licences are in its README, under \"Licence and pictures\".\n"
       writeFileSync(join(SITE, "dist/licences.txt"), `${own}\n${libraries}\n## The typeface Rubik\n\n${rubik}`)
     },
   }

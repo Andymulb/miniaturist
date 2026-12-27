@@ -1,38 +1,38 @@
 {
-  "height_mm": 60,
+  "height_mm": 45,
   "photo": {
     "size_px": [
-      12000,
-      8000
+      3625,
+      2420
     ],
     "subject_px": [
-      2799,
-      855,
-      6476,
-      6566
+      766,
+      239,
+      1428,
+      1942
     ],
     "camera": {
       "center_px": [
-        6324.95751953125,
-        3548.140625
+        2138.024658203125,
+        1560.9144287109375
       ],
-      "focal_px": 11064.1142578125,
+      "focal_px": 6624.841796875,
       "from_world": [
-        0.8685200810432434,
-        -0.09109637141227722,
-        0.48721078038215637,
-        0.495440274477005,
-        0.1306934356689453,
-        -0.8587538599967957,
-        0.014554113149642944,
-        0.9872288107872009,
-        0.15864267945289612,
-        -8.415631294250488,
-        -36.75653839111328,
-        -117.63013458251953
+        0.9600410461425781,
+        -0.11645238101482391,
+        -0.25447985529899597,
+        -0.25514185428619385,
+        0.009438315406441689,
+        -0.9668575525283813,
+        0.11499472707509995,
+        0.9931514263153076,
+        -0.020650707185268402,
+        -16.986007690429688,
+        -16.7152042388916,
+        -162.4735565185547
       ]
     },
-    "error_mm": 1.866
+    "error_mm": 1.141
   },
   "check": {
     "base_top_mm": 4,
@@ -40,89 +40,138 @@
     "problems": [
       {
         "at": [
-          -27.004,
-          -2.034,
-          13.684
+          7.531,
+          0.047,
+          5.89
         ],
-        "diameter_mm": 2.188,
-        "height_mm": 9.684,
-        "id": "thin-leg-1-ccc5",
+        "diameter_mm": 2.441,
+        "height_mm": 1.89,
+        "id": "thin-leg-1-a6c9",
         "problem": "thin_leg",
         "repair": {
           "action": "thicken",
-          "amount_mm": 0.456,
+          "amount_mm": 0.329,
           "at": [
-            -27.004,
-            -2.034,
-            13.684
+            7.531,
+            0.047,
+            5.89
           ],
-          "radius_mm": 3.328
+          "radius_mm": 2.5
         },
         "severity": "warning",
         "wanted_mm": 2.5
       },
       {
         "at": [
-          -23.842,
-          4.065,
-          12.884
+          15.9,
+          9.9,
+          28.29
         ],
-        "diameter_mm": 2.41,
-        "height_mm": 8.884,
-        "id": "thin-leg-2-ccc5",
-        "problem": "thin_leg",
+        "id": "thin-part-1-a6c9",
+        "length_mm": 13.6,
+        "problem": "thin_part",
         "repair": {
           "action": "thicken",
-          "amount_mm": 0.345,
+          "amount_mm": 0.4,
           "at": [
-            -23.842,
-            4.065,
-            12.884
+            13.9,
+            8.6,
+            28.39
           ],
-          "radius_mm": 2.5
+          "below_mm": 1.2,
+          "radius_mm": 19.385
         },
         "severity": "warning",
-        "wanted_mm": 2.5
+        "volume_mm3": 36.04,
+        "wanted_mm": 1.2
+      },
+      {
+        "at": [
+          -15.3,
+          6.5,
+          30.89
+        ],
+        "id": "thin-part-2-a6c9",
+        "length_mm": 12.4,
+        "problem": "thin_part",
+        "repair": {
+          "action": "thicken",
+          "amount_mm": 0.4,
+          "at": [
+            -13.1,
+            5,
+            30.99
+          ],
+          "below_mm": 1.2,
+          "radius_mm": 18.679
+        },
+        "severity": "warning",
+        "volume_mm3": 27.672,
+        "wanted_mm": 1.2
+      },
+      {
+        "at": [
+          0.1,
+          9.1,
+          6.49
+        ],
+        "id": "thin-part-3-a6c9",
+        "length_mm": 4,
+        "problem": "thin_part",
+        "repair": {
+          "action": "thicken",
+          "amount_mm": 0.4,
+          "at": [
+            0.2,
+            9,
+            6.39
+          ],
+          "below_mm": 1.2,
+          "radius_mm": 5.322
+        },
+        "severity": "warning",
+        "volume_mm3": 2.872,
+        "wanted_mm": 1.2
       }
     ],
-    "thinnest_after_mm": 2.68
+    "thinnest_after_mm": 2.96
   },
   "name_top_mm": 4.8,
   "few": {
     "filaments": [
       {
         "colour": {
-          "colour": "#8B5A34",
-          "name": "brown",
-          "number": 1
-        },
-        "share": 0.856,
-        "shown": "#8B5A34"
-      },
-      {
-        "colour": {
           "colour": "#262626",
           "name": "black",
           "number": 1
         },
-        "share": 0.119,
+        "share": 0.564,
         "shown": "#262626"
       },
       {
         "colour": {
-          "colour": "#CFAE82",
-          "name": "beige",
+          "colour": "#F0EEE8",
+          "name": "white",
           "number": 1
         },
-        "share": 0.025,
-        "shown": "#CFAE82"
+        "share": 0.365,
+        "shown": "#F0EEE8"
+      },
+      {
+        "colour": {
+          "colour": "#E08CAB",
+          "name": "pink",
+          "number": 1
+        },
+        "share": 0.071,
+        "shown": "#E08CAB"
       }
     ],
-    "base": 3,
+    "base": 2,
     "cost": {
-      "changes": 310,
-      "grams": 110,
-      "minutes": 540
+      "changes": 270,
+      "grams": 90,
+      "minutes": 480
     }
   },
   "full": {
@@ -130,12 +179,12 @@
   },
   "from_photo": {
     "from": [
-      0.487,
-      -0.859,
-      0.159
+      -0.254,
+      -0.967,
+      -0.021
     ],
     "is_matched": true,
     "photo": "photo-1",
-    "shows": 0.394
+    "shows": 0.447
   }
 }

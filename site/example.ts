@@ -35,7 +35,7 @@ export interface Example {
   check: {
     base_top_mm: number
     accuracy_mm: number
-    problems: Extract<Problem, { problem: "thin_leg" }>[]
+    problems: Extract<Problem, { problem: "thin_leg" | "thin_part" }>[]
     thinnest_after_mm: number
   }
   name_top_mm: number
@@ -44,6 +44,9 @@ export interface Example {
   from_photo: FromPhoto
 }
 const example = facts as unknown as Example
+
+/** Animals usually look to the right in a photo, and the views count on that. This penguin looks at the camera. */
+const FACING = -90
 
 const FIGURES = { subject, weak, repaired, few, full }
 const loaded = new Map<string, Promise<unknown>>()
@@ -84,7 +87,7 @@ const [root] = document.getElementsByClassName("example") as HTMLCollectionOf<HT
 const all = <E extends HTMLElement>(what: string) => [...root.querySelectorAll<E>(what)]
 const one = <E extends HTMLElement>(what: string) => root.querySelector<E>(what)!
 const isGerman = document.documentElement.lang === "de"
-const { thick } = isGerman ? german : english
+const { thick, thinnerThan } = isGerman ? german : english
 const { mm } = formats(isGerman ? "de" : "en-GB")
 
 type Step = "photo" | "model" | "compare" | "repair" | "base" | "colours"
@@ -159,8 +162,8 @@ const SHOW: Record<Step, () => Promise<() => void>> = {
       const { problems, base_top_mm } = example.check
       stand(isStrong ? after.mesh : before.mesh)
       if (isStrong) stage.compare(before.mesh, base_top_mm)
-      else problems.forEach(({ at, diameter_mm }) => ring(at, thick(mm(diameter_mm))))
-      stage.lookAt(problems[0].at, 17)
+      else for (const it of problems) ring(it.at, it.problem === "thin_leg" ? thick(mm(it.diameter_mm)) : thinnerThan(mm(it.wanted_mm)))
+      stage.lookFrom(seen.turn, seen.tilt)
     }
   },
   base: async () => {
@@ -168,7 +171,7 @@ const SHOW: Record<Step, () => Promise<() => void>> = {
     return () => {
       stand(mesh)
       stage.letters(example.name_top_mm)
-      stage.lookFrom(12, 24)
+      stage.lookFrom(-6, 26)
     }
   },
   colours: async () => {
@@ -179,7 +182,7 @@ const SHOW: Record<Step, () => Promise<() => void>> = {
       if (look === "few") stage.dye({ colours, points, base: colours[example.few.base - 1] })
       if (look === "full") stage.dye({ colours: [], points, base: example.full.base })
       stage.letters(look === "one" ? example.name_top_mm : null)
-      if (shown !== "colours") stage.lookFrom(20, 22)
+      if (shown !== "colours") stage.lookFrom(-10, 16)
     }
   },
 }
@@ -276,7 +279,7 @@ function begin() {
   }
   for (const button of all("[data-go]")) button.addEventListener("click", () => open(button.dataset.go as Step, true))
   for (const button of all("[data-side]")) {
-    button.addEventListener("click", () => stage.look(button.dataset.side as Side))
+    button.addEventListener("click", () => stage.look(button.dataset.side as Side, FACING))
   }
   fade.addEventListener("input", () => stage.fade(fade.valueAsNumber))
   one("#strengthen").addEventListener("click", () => ((isStrong = true), void show(), one("#take-back").focus()))

@@ -20,7 +20,7 @@
     <meta property="og:title" content="Aus einem Foto eine 3D-Figur zum Drucken" />
     <meta property="og:description" content="Auf deinem eigenen Mac, kostenlos und quelloffen. Gemessen oder als Vermutung markiert." />
     <meta property="og:image" content="https://andymulb.github.io/miniaturist/share.jpg" />
-    <meta property="og:image:alt" content="Das Foto eines braunen Pferds und die 3D-Figur, die eine KI daraus gemacht hat, in Vollfarbe und in drei Filamenten, wie die App sie zeigt." />
+    <meta property="og:image:alt" content="Das Foto eines Pinguins und die 3D-Figur, die eine KI daraus gemacht hat, in Vollfarbe und in drei Filamenten, wie die App sie zeigt." />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="../../web/public/icon.svg" type="image/svg+xml" />
     <script src="/live.js"></script>
@@ -60,7 +60,7 @@
         <h2 id="example-title">Ein Foto, der ganze Weg</h2>
 
         <div class="room">
-          <div class="stage" data-label="Das Pferd als 3D-Figur. Pfeiltasten drehen es, Plus und Minus zoomen."></div>
+          <div class="stage" data-label="Der Pinguin als 3D-Figur. Pfeiltasten drehen ihn, Plus und Minus zoomen."></div>
           <button type="button" class="pane result in-photo" data-go="colours">
             <img src="../example/full.jpg" width="1200" height="800" alt="" />
             KI-Ergebnis
@@ -96,7 +96,7 @@
           <li data-step="photo" data-open>
             <h3><b>1</b> <span>Foto</span></h3>
             <div class="body">
-              <img class="still" src="../example/lines.jpg" width="1200" height="800" alt="Ein braunes Pferd mit weißer Blesse und einem weißen Fuß steht auf einer Wiese. Um das Pferd läuft eine weiße Linie." />
+              <img class="still" src="../example/lines.jpg" width="1200" height="800" alt="Ein schwarz-weißer Pinguin läuft mit ausgebreiteten Flügeln über grünes Moos. Um ihn läuft eine weiße Linie." />
               <p class="lead">Am Anfang steht ein Foto.</p>
               <p>Den Umriss findet die App selbst, auf deinem Mac. Was innerhalb der weißen Linie liegt, wird zur Figur.</p>
               <button type="button" class="next" data-go="model">Weiter: 3D-Modell</button>
@@ -105,13 +105,13 @@
           <li data-step="model">
             <h3><b>2</b> <span>3D-Modell</span></h3>
             <div class="body">
-              <img class="still" src="../example/model.jpg" loading="lazy" width="1200" height="800" alt="Dasselbe Pferd als graues 3D-Modell, an einer Skala 60&nbsp;mm hoch." />
+              <img class="still" src="../example/model.jpg" loading="lazy" width="1200" height="800" alt="Derselbe Pinguin als graues 3D-Modell, an einer Skala 45&nbsp;mm hoch." />
               <p class="lead">Ein KI-Modell macht drei Entwürfe, und du wählst einen.</p>
               <p>
-                <span class="live-only">Dreh es herum.</span> Das Foto zeigt 39&nbsp;% von diesem Pferd. Der Rest ist geraten, und die ganze Tiefe auch.
+                <span class="live-only">Dreh es herum.</span> Das Foto zeigt 44&nbsp;% von diesem Pinguin. Der Rest ist geraten, und die ganze Tiefe auch.
               </p>
               <p>
-                Sieh vor dem Wählen genau hin: Bei einem anderen der drei stand ein Stück Schweif hinter einem Bein heraus. Die App merkt das nicht.
+                Sieh vor dem Wählen genau hin: Bei einem Entwurf bog sich der Schnabel nach oben. Die App merkt das nicht. Ist keiner gut, macht sie drei neue. Das hier ist der achte.
               </p>
               <button type="button" class="next" data-go="compare">Weiter: Vergleich</button>
             </div>
@@ -121,25 +121,25 @@
             <div class="body">
               <img class="still" src="../example/compare.jpg" loading="lazy" width="1200" height="800" alt="Die graue Figur liegt über dem Foto. Eine weiße Linie zeigt den Umriss im Foto, eine rote den der Figur. Sie decken sich fast." />
               <p class="lead">Passt sie zum Foto?</p>
-              <p class="answer sure">Umriss passt bis auf 1,9&nbsp;mm</p>
+              <p class="answer sure">Umriss passt bis auf 1,1&nbsp;mm</p>
               <p class="answer guess">Tiefe und Details ungeprüft</p>
-              <p>Die App findet heraus, von wo das Foto entstand, und legt die Figur darüber, 60&nbsp;mm hoch. Ein Foto gibt einen Umriss und sonst nichts. Ein Gesicht musst du also selbst beurteilen.</p>
+              <p>Die App findet heraus, von wo das Foto entstand, und legt die Figur darüber, 45&nbsp;mm hoch. Ein Foto gibt einen Umriss und sonst nichts. Ein Gesicht musst du also selbst beurteilen.</p>
               <button type="button" class="next" data-go="repair">Weiter: Prüfung</button>
             </div>
           </li>
           <li data-step="repair">
             <h3><b>4</b> <span>Prüfung</span></h3>
             <div class="body">
-              <img class="still" src="../example/repair-de.jpg" loading="lazy" width="1200" height="800" alt="Die Hinterbeine von nahem. Zwei Ringe zeigen die dünnen Stellen: 2,2&nbsp;mm und 2,4&nbsp;mm dick." />
+              <img class="still" src="../example/repair-de.jpg" loading="lazy" width="1200" height="800" alt="Die graue Figur auf ihrem Sockel. Ringe zeigen die dünnen Stellen: ein Bein, 2,4&nbsp;mm dick, und beide Flügel und den Schwanz, dünner als 1,2&nbsp;mm." />
               <p class="lead">Lässt sie sich drucken?</p>
               <div class="is-weak">
-                <p class="answer warn">2 Beine, 2,2 bis 2,4&nbsp;mm dick</p>
-                <p>2,5&nbsp;mm wären sicherer. Auf ±0,2&nbsp;mm genau gemessen. Die 2,5&nbsp;mm sind eine Faustregel.</p>
-                <button type="button" class="next plain live-only" id="strengthen">Beide Stellen verstärken</button>
+                <p class="answer warn">1 Bein, 2,4&nbsp;mm dick, und 3 dünne Teile</p>
+                <p>Beim Bein wären 2,5&nbsp;mm sicherer. Beide Flügel und der Schwanz sind stellenweise dünner als 1,2&nbsp;mm. Auf ±0,2&nbsp;mm genau gemessen. Die Grenzen sind Faustregeln.</p>
+                <button type="button" class="next plain live-only" id="strengthen">Alle 4 Stellen verstärken</button>
               </div>
               <div class="is-strong">
                 <p class="answer sure">Nichts mehr zu verstärken</p>
-                <p>Das dünnste Bein hat jetzt 2,7&nbsp;mm. Die App trägt nur dort Material auf, wo es zu dünn war, und du kannst es zurücknehmen.</p>
+                <p>Das dünnste Bein hat jetzt 3&nbsp;mm. Die App trägt nur dort Material auf, wo es zu dünn war, und du kannst es zurücknehmen.</p>
                 <button type="button" class="next plain live-only" id="take-back">Zurücknehmen</button>
               </div>
               <button type="button" class="next" data-go="base">Weiter: Sockel und Name</button>
@@ -148,10 +148,10 @@
           <li data-step="base">
             <h3><b>5</b> <span>Sockel und Name</span></h3>
             <div class="body">
-              <img class="still" src="../example/base.jpg" loading="lazy" width="1200" height="800" alt="Die Figur steht auf einem ovalen Sockel mit dem Namen Luna in erhabenen Buchstaben." />
+              <img class="still" src="../example/base.jpg" loading="lazy" width="1200" height="800" alt="Die Figur steht auf einem ovalen Sockel mit dem Namen Pip in erhabenen Buchstaben." />
               <p class="lead">Sie steht auf einem Sockel, mit Namen.</p>
               <p>
-                Größe und Platz von beidem schlägt die App vor. Hier sind die Buchstaben 8,2&nbsp;mm hoch. Die kleinsten, die sie bei dieser Schrift nimmt, haben 4,2&nbsp;mm. In der App ziehst du alles dorthin, wo du es haben willst.
+                Größe und Platz von beidem schlägt die App vor. Hier sind die Buchstaben 4,4&nbsp;mm hoch, die kleinsten, die sie bei diesem Namen in dieser Schrift nimmt. In der App ziehst du alles dorthin, wo du es haben willst.
               </p>
               <button type="button" class="next" data-go="colours">Weiter: Farben</button>
             </div>
@@ -159,7 +159,7 @@
           <li data-step="colours">
             <h3><b>6</b> <span>Farben</span></h3>
             <div class="body">
-              <img class="still" src="../example/few.jpg" loading="lazy" width="1200" height="800" alt="Die Figur in drei Filamenten: Braun, Schwarz und Beige." />
+              <img class="still" src="../example/few.jpg" loading="lazy" width="1200" height="800" alt="Die Figur in drei Filamenten: Schwarz, Weiß und Rosa." />
               <img class="still" src="../example/full.jpg" loading="lazy" width="1200" height="800" alt="Die Figur in Vollfarbe, nah am Foto." />
               <p class="lead">Eine Farbe, ein paar oder alle</p>
               <fieldset class="live-only">
@@ -169,10 +169,10 @@
                 <label><input type="radio" name="look" value="full" checked /> <span>Vollfarbe</span></label>
               </fieldset>
               <p class="with-one">Bei einer Farbe wählst du das Filament am Drucker.</p>
-              <p class="with-few">Braun, Schwarz und Beige. Etwa 310 Filamentwechsel brauchen grob 9&nbsp;Stunden und 110&nbsp;g mehr.</p>
-              <p class="with-full">Vollfarbe ist für einen Druckdienst. Er braucht dickere Teile, darum haben die Beine mehr Material.</p>
+              <p class="with-few">Schwarz, Weiß und Rosa. Etwa 270 Filamentwechsel brauchen grob 8&nbsp;Stunden und 90&nbsp;g mehr.</p>
+              <p class="with-full">Vollfarbe ist für einen Druckdienst. Er braucht dickere Teile, darum haben Beine und Flügel mehr Material.</p>
               <p class="colours-guess">
-                Die Farben sind an die 39&nbsp;% angeglichen, die das Foto zeigt. Die übrigen sind geraten, und kein Farbton ist genau.
+                Die Farben sind an die 44&nbsp;% angeglichen, die das Foto zeigt. Die übrigen sind geraten, und kein Farbton ist genau.
               </p>
               <a class="next" href="#install">Eigenes Foto probieren</a>
             </div>
@@ -180,14 +180,45 @@
         </ol>
         <p class="source">
           Von KI gemacht aus diesem Foto:
-          <a href="https://commons.wikimedia.org/wiki/File%3AHorse_posing_in_the_grass.jpg">Horse posing in the grass</a>,
-          Wikimedia Commons, CC0. Alles hier kommt aus der App und wurde für diese Seite verkleinert. Von Hand gewählt: der Entwurf, die Höhe von 60&nbsp;mm und der Name.
+          <a href="https://commons.wikimedia.org/wiki/File%3A2019-03-03_Chinstrap_penguin_on_Barrientos_Island%2C_Antarctica.jpg">Chinstrap penguin on Barrientos Island</a>
+          von Gordon Leggett, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Die Figur und ihre Bilder sind daraus gemacht und stehen unter derselben Lizenz. Alles hier kommt aus der App und wurde für diese Seite verkleinert. Von Hand gewählt: der Entwurf, die Höhe von 45&nbsp;mm, die Filamente und der Name.
+        </p>
+      </section>
+
+      <section class="animals" aria-labelledby="animals-title">
+        <h2 id="animals-title">Andere Tiere, je ein Foto</h2>
+        <div class="row">
+          <figure>
+            <img src="../animals/dog.jpg" loading="lazy" width="480" height="937" alt="Ein Hund in Schwarz, Braun und Weiß steht seitlich da, oben im Foto, darunter als Figur auf einem Sockel." />
+            <figcaption>Hund</figcaption>
+          </figure>
+          <figure>
+            <img src="../animals/rabbit.jpg" loading="lazy" width="480" height="937" alt="Ein weißes Kaninchen sitzt auf einem Felsen, oben im Foto, darunter als Figur auf einem Sockel." />
+            <figcaption>Kaninchen</figcaption>
+          </figure>
+          <figure>
+            <img src="../animals/gorilla.jpg" loading="lazy" width="480" height="937" alt="Ein Gorilla sitzt da, einen Arm vor dem Bauch, oben im Foto, darunter als Figur auf einem Sockel." />
+            <figcaption>Gorilla</figcaption>
+          </figure>
+          <figure>
+            <img src="../animals/quokka.jpg" loading="lazy" width="480" height="937" alt="Ein Quokka steht aufrecht und lässt die Vorderpfoten vor dem Bauch hängen, oben im Foto, darunter als Figur auf einem Sockel." />
+            <figcaption>Quokka</figcaption>
+          </figure>
+        </div>
+        <p class="source">
+          Oben das Foto, darunter die Figur, die eine KI daraus gemacht hat, in Vollfarbe, wie die App sie zeigt. Die Entwürfe sind von Hand gewählt.
+          Der braune Schwanz des Kaninchens und der grüne Fleck an der Hand des Gorillas sind Fehler der KI. In der App korrigierst du solche Stellen mit einem Tippen. Fotos von Wikimedia Commons, zugeschnitten:
+          <a href="https://commons.wikimedia.org/wiki/File%3ABeagle-Harrier2.JPG">Beagle-Harrier2</a> von Grzes1966, CC0,
+          <a href="https://commons.wikimedia.org/wiki/File%3AWhite_rabbit_with_blue_eyes_on_a_rock.jpg">White rabbit with blue eyes on a rock</a> von Joselodos, CC0,
+          <a href="https://commons.wikimedia.org/wiki/File%3AGorilla_gorilla_gorilla_01.jpg">Gorilla gorilla gorilla 01</a> von H. Zell, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>,
+          <a href="https://commons.wikimedia.org/wiki/File%3AQuokka_-_Happy_Local_-_panoramio.jpg">Quokka – Happy Local</a> von Craig L Whiteside, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.
+          Die Figur des Gorillas und ihr Bild stehen unter der Lizenz des Fotos.
         </p>
       </section>
 
       <section id="film" class="film" aria-labelledby="film-title">
         <h2 id="film-title">Die App in zwei Minuten</h2>
-        <video controls playsinline preload="none" width="1920" height="1080" poster="../film/poster-de.jpg" src="../film/miniaturist-de.mp4" aria-label="Film der App: Aus dem Foto eines Pferds wird eine Figur mit Sockel und Name, fertig zum Drucken. Die Schritte sind die des Beispiels oben."></video>
+        <video controls playsinline preload="none" width="1920" height="1080" poster="../film/poster-de.jpg" src="../film/miniaturist-de.mp4" aria-label="Film der App: Aus dem Foto eines Pinguins wird eine Figur mit Sockel und Name, fertig zum Drucken. Die Schritte sind die des Beispiels oben."></video>
         <p class="source">Ohne Ton, mit Text im Bild. Wartezeiten sind gekürzt. Er lädt erst, wenn du ihn startest.</p>
       </section>
 

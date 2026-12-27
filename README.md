@@ -7,7 +7,7 @@
 
 **Turn one photo into a 3D figure to print, on your own Mac.** Free and open source, without an account.
 
-![A photo of a brown horse, the figure of it in full colour, and the same figure in brown, black and beige filament](assets/pictures/horse.jpg)
+![A photo of a penguin with spread flippers, the figure of it in full colour, and the same figure in black, white and pink filament](assets/pictures/penguin.jpg)
 
 *Left the photo, then the figure in full colour and in three filaments, as the app shows them. Made by AI from this one photo.*
 
@@ -15,9 +15,13 @@
 
 [Watch the film (2 minutes)](https://andymulb.github.io/miniaturist/#film) · [Turn the example around in your browser](https://andymulb.github.io/miniaturist/) · [Install it](#install-it) · [Deutsch](https://andymulb.github.io/miniaturist/de/) · [Legal notice (Impressum)](https://andymulb.github.io/miniaturist/legal.html)
 
-![The app shows a deer with rings around its thin legs and antlers, and asks about 5.2 mm that the photo doesn't show](assets/pictures/check.jpg)
+![Photos of a dog, a rabbit, a gorilla and a quokka, and below each the figure of it in full colour](assets/pictures/animals.jpg)
 
-*A deer, also made by AI from one photo. What could break has a ring. What the photo doesn't settle has a question mark.*
+*Other animals, also made by AI from one photo each. The drafts were chosen by hand.*
+
+![The app shows a dog with rings around its four thin legs, and labels where the outline differs from the photo](assets/pictures/check.jpg)
+
+*The check of the dog, only 40 mm high. What could break has a brown ring, what differs from the photo a red one. What the photo doesn't settle has a question mark.*
 
 > **New.** The whole way works, from a photo to the print file. The limits of the checks are rules of thumb. If you print a figure, please [tell us how it went](https://github.com/Andymulb/miniaturist/issues/new/choose).
 
@@ -89,8 +93,16 @@ Something doesn't work, or you have printed a figure? [Tell us](https://github.c
 
 ## Licence and pictures
 
-[Apache License 2.0](LICENSE), without any warranty as far as the law allows. The name and the logo are not part of it, see [TRADEMARK.md](TRADEMARK.md). `miniaturist licences` shows the licences of everything that comes along.
+[Apache License 2.0](LICENSE), without any warranty as far as the law allows. The name and the logo are not part of it, see [TRADEMARK.md](TRADEMARK.md), nor are the photos, the figures made from them and the films, see below. `miniaturist licences` shows the licences of everything that comes along.
 
 **Built with DINOv3.** The AI model includes DINOv3 by Meta. By loading it, you accept [its licence](assets/dinov3-licence.md), which doesn't allow its use for weapons, military, nuclear or espionage purposes.
 
-The photos are [Horse posing in the grass](https://commons.wikimedia.org/wiki/File%3AHorse_posing_in_the_grass.jpg) and [Fallow deer posing in the grass](https://commons.wikimedia.org/wiki/File%3AFallow_deer_posing_in_the_grass.jpg) from Wikimedia Commons, both CC0. So are the pictures of the figures, as far as we have any rights in them.
+The photos are from Wikimedia Commons, cut to size:
+
+- Penguin: [Chinstrap penguin on Barrientos Island](https://commons.wikimedia.org/wiki/File%3A2019-03-03_Chinstrap_penguin_on_Barrientos_Island,_Antarctica.jpg) by Gordon Leggett, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- Dog: [Beagle-Harrier2](https://commons.wikimedia.org/wiki/File%3ABeagle-Harrier2.JPG) by Grzes1966, CC0
+- Rabbit: [White rabbit with blue eyes on a rock](https://commons.wikimedia.org/wiki/File%3AWhite_rabbit_with_blue_eyes_on_a_rock.jpg) by Joselodos, CC0
+- Gorilla: [Gorilla gorilla gorilla 01](https://commons.wikimedia.org/wiki/File%3AGorilla_gorilla_gorilla_01.jpg) by H. Zell, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)
+- Quokka: [Quokka – Happy Local](https://commons.wikimedia.org/wiki/File%3AQuokka_-_Happy_Local_-_panoramio.jpg) by Craig L Whiteside, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
+
+AI turned them into the figures. The figures of the penguin (with its 3D data in `site/example`) and the gorilla, and all pictures that show them, are under the licence of their photo. The films are under CC BY-SA 4.0. The figures of the dog, the rabbit and the quokka are CC0, as far as we have any rights in them.

@@ -1,12 +1,12 @@
 /**
  * Makes the example of the project page out of a project of the app, small enough for a phone:
  *
- *   MINIATURIST_HOME=<folder> miniaturist new Luna horse.jpg
- *   MINIATURIST_HOME=<folder> miniaturist drafts luna
+ *   MINIATURIST_HOME=<folder> miniaturist new Pip penguin.jpg
+ *   MINIATURIST_HOME=<folder> miniaturist drafts pip
  *   MINIATURIST_HOME=<folder> miniaturist finish 3 --colours
- *   MINIATURIST_HOME=<folder> node site/make-example.ts luna 60
+ *   MINIATURIST_HOME=<folder> node site/make-example.ts pip 45 black,white,pink
  *
- * The number is the height in mm. The program does the rest here as anybody could: repair, base, name and colours. Afterwards
+ * The number is the height in mm. The filaments may be left out: then the app chooses them. The program does the rest here as anybody could: repair, base, name and colours. Afterwards
  * `npm run site:pictures` in `web` draws the pictures for browsers without 3D. The photo has to be free to use: it becomes public.
  */
 import { execFileSync } from "node:child_process"
@@ -27,7 +27,7 @@ const MOVES = 0.005
 /** Longest side of the photo in pixels. */
 const PHOTO = 1800
 
-const [project, height] = process.argv.slice(2)
+const [project, height, filaments] = process.argv.slice(2)
 if (!project || !Number(height)) throw new Error("Name a project and a height in mm.")
 const folder = join(import.meta.dirname, "example")
 const engine = JSON.parse(readFileSync(join(process.env.MINIATURIST_HOME!, ".engine.json"), "utf8"))
@@ -74,8 +74,8 @@ const plain = await run("change_settings", { height_mm: Number(height), method: 
 const [photo] = plain.photos
 const match = plain.photo_match && "photos" in plain.photo_match ? plain.photo_match.photos[0] : null
 if (!match?.camera || match.differences.length > 0) throw new Error("The page can only show a photo that matches.")
-const problems = plain.print_check!.problems.filter((it) => it.problem === "thin_leg")
-if (problems.length === 0) throw new Error("No thin leg to repair at this height. Try a smaller one.")
+const problems = plain.print_check!.problems.filter((it) => it.problem === "thin_leg" || it.problem === "thin_part")
+if (problems[0]?.problem !== "thin_leg") throw new Error("No thin leg to repair at this height. Try a smaller one.")
 await write("subject", `figures/${plain.figure}/subject`)
 await write("weak", `figures/${plain.figure}/finished`)
 
@@ -84,7 +84,8 @@ await write("repaired", `figures/${repaired.figure}/finished`)
 
 const name = plain.name
 await run("set_base", { name })
-const few = await run("set_colours", { figure: "photo", full: false })
+await run("set_colours", { figure: "photo", full: false })
+const few = await run("set_colours", { filaments: filaments?.split(",") ?? [] })
 await write("few", `figures/${few.figure}/fine`, { path: `figures/${few.figure}/colours/${few.colours!.id}`, each: 1 })
 
 await run("set_colours", { figure: "photo", full: true })
