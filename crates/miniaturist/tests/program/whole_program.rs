@@ -3,7 +3,7 @@
 use std::{
     fs::{self, File},
     path::Path,
-    process::{Command, Stdio},
+    process::Command,
     sync::mpsc::channel,
     thread::{self, sleep},
     time::{Duration, SystemTime},
@@ -78,7 +78,7 @@ fn the_name_alone_opens_the_app_in_a_terminal() {
     let home = Home::new();
     let browser = Browser::new(home.path());
     let mut script = Command::new("/usr/bin/script");
-    script.args(["-q", "/dev/null", PROGRAM]).stdin(Stdio::null());
+    script.args(["-q", "/dev/null", PROGRAM]).stdin(std::process::Stdio::null());
     script
         .env("MINIATURIST_HOME", home.path())
         .env("MINIATURIST_MODEL", "/nowhere")

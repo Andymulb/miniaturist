@@ -154,6 +154,7 @@ impl ModelFile {
 pub struct Files {
     folder: PathBuf,
     /// Always [`PICTURE_CHECK`], except in tests, which make up a small network.
+    #[cfg_attr(not(target_os = "macos"), expect(dead_code))]
     pub(crate) picture_check: ModelFile,
 }
 

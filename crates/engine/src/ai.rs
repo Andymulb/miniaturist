@@ -185,6 +185,8 @@ impl Ai {
         let needed = missing + SPARE;
         // The folder itself may not be there yet.
         let disk = self.folder.ancestors().find_map(|folder| statvfs(folder).ok());
+        // A block count has 32 bits on a Mac and 64 elsewhere.
+        #[cfg_attr(not(target_os = "macos"), expect(clippy::useless_conversion))]
         let free = disk.map_or(u64::MAX, |disk| u64::from(disk.blocks_available()) * disk.fragment_size());
         if free < needed {
             let text = format!(
