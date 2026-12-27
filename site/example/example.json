@@ -1,0 +1,141 @@
+{
+  "height_mm": 60,
+  "photo": {
+    "size_px": [
+      12000,
+      8000
+    ],
+    "subject_px": [
+      2799,
+      855,
+      6476,
+      6566
+    ],
+    "camera": {
+      "center_px": [
+        6324.95751953125,
+        3548.140625
+      ],
+      "focal_px": 11064.1142578125,
+      "from_world": [
+        0.8685200810432434,
+        -0.09109637141227722,
+        0.48721078038215637,
+        0.495440274477005,
+        0.1306934356689453,
+        -0.8587538599967957,
+        0.014554113149642944,
+        0.9872288107872009,
+        0.15864267945289612,
+        -8.415631294250488,
+        -36.75653839111328,
+        -117.63013458251953
+      ]
+    },
+    "error_mm": 1.866
+  },
+  "check": {
+    "base_top_mm": 4,
+    "accuracy_mm": 0.2,
+    "problems": [
+      {
+        "at": [
+          -27.004,
+          -2.034,
+          13.684
+        ],
+        "diameter_mm": 2.188,
+        "height_mm": 9.684,
+        "id": "thin-leg-1-ccc5",
+        "problem": "thin_leg",
+        "repair": {
+          "action": "thicken",
+          "amount_mm": 0.456,
+          "at": [
+            -27.004,
+            -2.034,
+            13.684
+          ],
+          "radius_mm": 3.328
+        },
+        "severity": "warning",
+        "wanted_mm": 2.5
+      },
+      {
+        "at": [
+          -23.842,
+          4.065,
+          12.884
+        ],
+        "diameter_mm": 2.41,
+        "height_mm": 8.884,
+        "id": "thin-leg-2-ccc5",
+        "problem": "thin_leg",
+        "repair": {
+          "action": "thicken",
+          "amount_mm": 0.345,
+          "at": [
+            -23.842,
+            4.065,
+            12.884
+          ],
+          "radius_mm": 2.5
+        },
+        "severity": "warning",
+        "wanted_mm": 2.5
+      }
+    ],
+    "thinnest_after_mm": 2.68
+  },
+  "name_top_mm": 4.8,
+  "few": {
+    "filaments": [
+      {
+        "colour": {
+          "colour": "#8B5A34",
+          "name": "brown",
+          "number": 1
+        },
+        "share": 0.856,
+        "shown": "#8B5A34"
+      },
+      {
+        "colour": {
+          "colour": "#262626",
+          "name": "black",
+          "number": 1
+        },
+        "share": 0.119,
+        "shown": "#262626"
+      },
+      {
+        "colour": {
+          "colour": "#CFAE82",
+          "name": "beige",
+          "number": 1
+        },
+        "share": 0.025,
+        "shown": "#CFAE82"
+      }
+    ],
+    "base": 3,
+    "cost": {
+      "changes": 310,
+      "grams": 110,
+      "minutes": 540
+    }
+  },
+  "full": {
+    "base": "#CDCBC5"
+  },
+  "from_photo": {
+    "from": [
+      0.487,
+      -0.859,
+      0.159
+    ],
+    "is_matched": true,
+    "photo": "photo-1",
+    "shows": 0.394
+  }
+}

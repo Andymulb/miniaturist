@@ -1,0 +1,31 @@
+name: Tell us how it went
+description: Something doesn't work, or you have printed a figure.
+body:
+  - type: markdown
+    attributes:
+      value: Everybody can read this. Please leave out photos of people and anything private.
+  - type: dropdown
+    id: about
+    attributes:
+      label: What is it about?
+      options:
+        - Something doesn't work
+        - I printed a figure
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: >-
+        If something doesn't work: what did you do, what did you expect, and what did the app say?
+        If you printed a figure: which printer or service, material and height, and what broke or got lost?
+        Did the app warn you about that place?
+    validations:
+      required: true
+  - type: input
+    id: computer
+    attributes:
+      label: Version and computer
+      description: What "miniaturist --version" says, the chip and memory of your Mac, and the version of macOS.
+      placeholder: 0.2.0, M2 with 16 GB, macOS 15

@@ -1,0 +1,36 @@
+[package]
+name = "miniaturist-engine"
+description = "Projects, undo, background work and the operations every client uses"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+axum.workspace = true
+image.workspace = true
+jiff.workspace = true
+miniaturist-colours.workspace = true
+miniaturist-compare.workspace = true
+miniaturist-figure.workspace = true
+miniaturist-generate.workspace = true
+miniaturist-geometry.workspace = true
+miniaturist-photo.workspace = true
+nix = { workspace = true, features = ["fs"] }
+rust-embed.workspace = true
+schemars.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+serde_path_to_error.workspace = true
+thiserror.workspace = true
+tokio = { workspace = true, features = ["net", "rt", "sync", "time"] }
+tracing.workspace = true
+ureq.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+zip.workspace = true
+
+[lints]
+workspace = true

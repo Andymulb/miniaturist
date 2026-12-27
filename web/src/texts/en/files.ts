@@ -1,0 +1,32 @@
+/** Step 1: name, files, height, print method and how the figure stands. */
+export const files = {
+  title: "Photo and model",
+  line: (height: string, photos: number) =>
+    `${height} high, ${photos === 0 ? "no photo" : photos === 1 ? "1 photo" : `${photos} photos`}`,
+  name: "Name of the figure",
+  height: "Height",
+  heightHint: "Without the base",
+  method: "Print with",
+  methods: {
+    "filament-0.4": "Filament, 0.4 mm nozzle",
+    "filament-0.2": "Filament, 0.2 mm nozzle",
+    "print-service": "Print service, powder",
+  },
+  models: "3D model",
+  modelsHint: "The chosen one becomes the figure.",
+  photos: "Photos",
+  add: "Add files",
+  noSubject: "No subject found",
+  subjects: (subjects: number) => `${subjects} subjects found`,
+  ownCutOut: "With your outline",
+  correct: "Correct the outline",
+  correctOf: (photo: string) => `Correct the outline of ${photo}`,
+  takeOut: (photo: string) => `Take ${photo} out`,
+  noPhoto: "Without a photo, nobody checks whether the figure looks like the subject.",
+  onePhoto: "A second photo from another side also checks the depth.",
+  whichSide: "Show which side is up",
+  whichSideHow: "Turn the 3D model until it stands upright on the screen.",
+  inPhoto: "How it stands in the photo",
+  upright: "This is upright",
+  leaveAsItWas: "Leave it as it was",
+}

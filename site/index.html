@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Miniaturist: 3D figures from photos, measured or marked as a guess</title>
+    <meta
+      name="description"
+      content="Free app for the Mac that turns photos into 3D figures and checks whether they can be printed. Unfinished, open source."
+    />
+    <link rel="canonical" href="https://andymulb.github.io/miniaturist/" />
+    <link rel="alternate" hreflang="en" href="https://andymulb.github.io/miniaturist/" />
+    <link rel="alternate" hreflang="de" href="https://andymulb.github.io/miniaturist/de/" />
+    <meta property="og:title" content="Miniaturist" />
+    <meta property="og:description" content="Turns photos into 3D figures and checks whether they can be printed." />
+    <meta property="og:image" content="https://andymulb.github.io/miniaturist/share.jpg" />
+    <link rel="icon" href="../web/public/icon.svg" type="image/svg+xml" />
+    <script src="/live.js"></script>
+    <link rel="stylesheet" href="./page.css" />
+    <script type="module" src="./example.ts"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to the content</a>
+    <header class="bar">
+      <a class="name" href="./">
+        <svg aria-hidden="true" viewBox="4 4 56 56"><path d="M44 4H60V60H44V28L32 44 20 28V4L32 20Z" /><path d="M4 4H20V60H4V52H12V48H4V44H8V40H4V36H12V32H4V28H8V24H4V20H12V16H4Z" /></svg>
+        Miniaturist
+      </a>
+      <nav aria-label="Page">
+        <a href="./de/" lang="de" hreflang="de">Deutsch</a>
+        <a href="https://github.com/Andymulb/miniaturist">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="content">
+      <section class="hero">
+        <h1><span class="sure">Measured</span>, or marked as a <span class="guess">guess</span></h1>
+        <div>
+          <p>
+            Miniaturist turns photos into 3D figures and checks whether they can be printed, on your own Mac. Free and open
+            source.
+          </p>
+          <p class="links">
+            <a class="button" href="#install">Install it</a>
+            <a href="#unfinished">Unfinished: colours haven’t been printed yet</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="example" aria-labelledby="example-title" data-at="photo" data-look="full" data-state="loading">
+        <h2 id="example-title">One photo, the whole way</h2>
+
+        <div class="room">
+          <div class="stage" data-label="The horse as a 3D figure. Arrow keys turn it, plus and minus zoom."></div>
+          <p class="pane note" role="status" hidden>
+            <span class="in-model">The photo doesn’t show this side. Its shape is a guess.</span>
+            <span class="in-colours">The photo doesn’t show this side. Its colours are a guess.</span>
+          </p>
+          <p class="pane wait">Loading the figure …</p>
+          <p class="pane failed" role="alert">That didn’t load. <button type="button" class="again">Try again</button></p>
+          <div class="under">
+            <p class="pane lines in-photo"><i class="of-photo"></i> Photo</p>
+            <p class="pane lines in-compare">
+              <span><i class="of-photo"></i> Photo</span> <span><i class="of-figure"></i> Figure</span>
+            </p>
+            <p class="pane lines in-strong">
+              <i class="on"></i> was added
+            </p>
+            <p class="pane fade in-compare">
+              <label for="fade">Figure over the photo</label>
+              <input id="fade" type="range" min="0" max="1" step="0.01" value="0.35" />
+            </p>
+            <div class="pane sides" role="group" aria-label="Look from">
+              <button type="button" data-side="side">Side</button>
+              <button type="button" data-side="front">Front</button>
+              <button type="button" data-side="back">Back</button>
+              <button type="button" data-side="top">Top</button>
+            </div>
+          </div>
+        </div>
+
+        <ol class="steps">
+          <li data-step="photo" data-open>
+            <h3><b>1</b> <span>Photo</span></h3>
+            <div class="body">
+              <img class="still" src="./example/lines.jpg" width="1200" height="800" alt="A brown horse with a white blaze and one white foot stands in a meadow. A white line runs around it." />
+              <p class="lead">It starts with one photo.</p>
+              <p>The app finds the outline by itself, on your Mac. What lies inside the white line becomes the figure.</p>
+              <button type="button" class="next" data-go="model">Next: 3D model</button>
+            </div>
+          </li>
+          <li data-step="model">
+            <h3><b>2</b> <span>3D model</span></h3>
+            <div class="body">
+              <img class="still" src="./example/model.jpg" loading="lazy" width="1200" height="800" alt="The same horse as a grey 3D model, 60&nbsp;mm high on a scale." />
+              <p class="lead">An AI model makes three drafts, and you choose one.</p>
+              <p>
+                <span class="live-only">Turn it around.</span> The photo shows 39&nbsp;% of this horse. The rest is a guess, and so
+                is all depth.
+              </p>
+              <p>
+                Look closely before you choose: in another one of the three, a piece of the tail stuck out behind a leg. The app
+                doesn’t notice that.
+              </p>
+              <button type="button" class="next" data-go="compare">Next: Comparison</button>
+            </div>
+          </li>
+          <li data-step="compare">
+            <h3><b>3</b> <span>Comparison</span></h3>
+            <div class="body">
+              <img class="still" src="./example/compare.jpg" loading="lazy" width="1200" height="800" alt="The grey figure lies over the photo. A white line shows the outline of the photo, a red one that of the figure. They nearly cover each other." />
+              <p class="lead">Does it match the photo?</p>
+              <p class="answer sure">Outline matches to within 1.9&nbsp;mm</p>
+              <p class="answer guess">Depth and details not checked</p>
+              <p>The app finds out from where the photo was taken and lays the figure over it, 60&nbsp;mm high. One photo gives an outline and nothing more, so a face is for you to judge.</p>
+              <button type="button" class="next" data-go="repair">Next: Check</button>
+            </div>
+          </li>
+          <li data-step="repair">
+            <h3><b>4</b> <span>Check</span></h3>
+            <div class="body">
+              <img class="still" src="./example/repair-en.jpg" loading="lazy" width="1200" height="800" alt="Close view of the hind legs. Two rings mark the thin places: 2.2&nbsp;mm and 2.4&nbsp;mm thick." />
+              <p class="lead">Can it be printed?</p>
+              <div class="is-weak">
+                <p class="answer warn">2 legs, 2.2 to 2.4&nbsp;mm thick</p>
+                <p>2.5&nbsp;mm would be safer. Measured to ±0.2&nbsp;mm. The 2.5&nbsp;mm are a rule of thumb that no print of ours has confirmed yet.</p>
+                <button type="button" class="next plain live-only" id="strengthen">Strengthen both places</button>
+              </div>
+              <div class="is-strong">
+                <p class="answer sure">Nothing left to strengthen</p>
+                <p>The thinnest leg has 2.7&nbsp;mm now. The app only adds material where it was too thin, and you can take it back.</p>
+                <button type="button" class="next plain live-only" id="take-back">Take it back</button>
+              </div>
+              <button type="button" class="next" data-go="base">Next: Base and name</button>
+            </div>
+          </li>
+          <li data-step="base">
+            <h3><b>5</b> <span>Base and name</span></h3>
+            <div class="body">
+              <img class="still" src="./example/base.jpg" loading="lazy" width="1200" height="800" alt="The figure stands on an oval base with the name Luna in raised letters." />
+              <p class="lead">It stands on a base, with a name.</p>
+              <p>
+                The app proposes the size and place of both. Here the letters are 8.2&nbsp;mm high. The smallest it takes for this
+                typeface are 4.2&nbsp;mm. In the app you can pull all of it where you want it.
+              </p>
+              <button type="button" class="next" data-go="colours">Next: Colours</button>
+            </div>
+          </li>
+          <li data-step="colours">
+            <h3><b>6</b> <span>Colours</span></h3>
+            <div class="body">
+              <img class="still" src="./example/few.jpg" loading="lazy" width="1200" height="800" alt="The figure in three filaments: brown, black and beige." />
+              <img class="still" src="./example/full.jpg" loading="lazy" width="1200" height="800" alt="The figure in full colour, close to the photo." />
+              <p class="lead">One colour, a few, or all of them</p>
+              <fieldset class="live-only">
+                <legend>How the figure looks</legend>
+                <label><input type="radio" name="look" value="one" /> <span>Any one colour</span></label>
+                <label><input type="radio" name="look" value="few" /> <span>A few filaments</span></label>
+                <label><input type="radio" name="look" value="full" checked /> <span>Full colour</span></label>
+              </fieldset>
+              <p class="with-one">For one colour, you choose the filament at the printer.</p>
+              <p class="with-few">Brown, black and beige. About 310 filament changes take roughly 9&nbsp;hours and 110&nbsp;g more.</p>
+              <p class="with-full">Full colour is for a print service. It needs thicker parts, so the legs have more material.</p>
+              <p class="colours-guess">
+                The colours are matched to the 39&nbsp;% that the photo shows. The others are a guess, and no shade is exact.
+              </p>
+              <a class="next" href="#install">Try your own photo</a>
+            </div>
+          </li>
+        </ol>
+        <p class="source">
+          Made by AI from this photo:
+          <a href="https://commons.wikimedia.org/wiki/File%3AHorse_posing_in_the_grass.jpg">Horse posing in the grass</a>,
+          Wikimedia Commons, CC0. Everything here comes from the app and was made smaller for this page. Chosen by hand: the draft,
+          the height of 60&nbsp;mm and the name. Not printed.
+        </p>
+      </section>
+
+      <div class="more">
+        <section id="unfinished" class="notice">
+          <h2>New and unfinished</h2>
+          <p>
+            The whole way works, from a photo to the print file. But <strong>figures have only been printed in one
+            colour so far, none in several, and no limit of the checks has been confirmed by a real print.</strong> If you print a figure, please
+            <a href="https://github.com/Andymulb/miniaturist/issues/new/choose">tell us how it went</a>.
+          </p>
+        </section>
+
+        <section>
+          <h2>What it can’t do</h2>
+          <ul>
+            <li><strong>See the other side.</strong> One photo shows one side. The AI model makes up the rest.</li>
+            <li>
+              <strong>Always make a good draft.</strong> In our trials with animals and things, 14 of 81 had a serious
+              fault. If none is good, make three more.
+            </li>
+            <li><strong>Make people lifelike.</strong> Faces keep their main features, and fingers grow together.</li>
+            <li><strong>Print soft fur in a few filaments.</strong> It gets patchy.</li>
+            <li>
+              <strong>Take nude photos.</strong> A small check refuses photos that seem to show nudity. There is no switch for it.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>How well it measures</h2>
+          <p>We tried it on 156 computer-made photos of figures 7&nbsp;cm high, with known faults that can be seen in the outline.</p>
+          <dl class="numbers">
+            <div><dt>Parts 3&nbsp;mm too short that it found</dt><dd>96&nbsp;%</dd></div>
+            <div><dt>Parts 2&nbsp;mm too short that it found</dt><dd>70&nbsp;%</dd></div>
+            <div><dt>False alarms, of all figures without a fault</dt><dd>7&nbsp;%</dd></div>
+          </dl>
+          <p>
+            Most mistakes were where feet touch the ground.
+            <a href="https://github.com/Andymulb/miniaturist/blob/main/docs/more.md#how-well-it-compares">More about that</a>
+          </p>
+        </section>
+
+        <section id="install">
+          <h2>Install it</h2>
+          <p>Paste this line into Terminal. It needs no administrator password, installs Miniaturist and opens it.</p>
+          <div class="command">
+            <pre tabindex="0"><code id="line">curl -fsSL https://github.com/Andymulb/miniaturist/releases/latest/download/install.sh | sh</code></pre>
+            <button type="button" data-copy="line" data-done="Copied" hidden>Copy</button>
+          </div>
+          <ul>
+            <li>A Mac with an Apple chip and macOS 14 or newer</li>
+            <li>16&nbsp;GB of memory. <strong>Nobody has tried it with 16&nbsp;GB yet.</strong></li>
+            <li>12&nbsp;GB of free disk space. The first time, it loads its AI model, about 10&nbsp;GB. Colours need 3.5&nbsp;GB more.</li>
+          </ul>
+          <p>
+            Terminal may say “Possible malware, Paste blocked”, because the line comes from a web page. “Paste Anyway” goes on.
+            You can <a href="https://github.com/Andymulb/miniaturist/blob/main/scripts/install.sh">read the script</a> first.
+          </p>
+        </section>
+
+        <section>
+          <h2>Your photos</h2>
+          <p>
+            They stay on your computer. There is no account and no tracking. The program connects to GitHub to install and to
+            Hugging Face to load the AI model, and both see your IP address. Claude Code or Codex can do all of it for you. If
+            they look at pictures, those go to the company that runs them.
+          </p>
+          <p>Only use photos that you may use, and ask people before you make a figure of them.</p>
+        </section>
+
+        <section>
+          <h2>How it’s made</h2>
+          <p>
+            Most of the code was written by AI agents, directed by a person. It is a private project under the
+            <a href="https://github.com/Andymulb/miniaturist/blob/main/LICENSE">Apache License 2.0</a>, without any warranty as
+            far as the law allows. <a href="https://github.com/Andymulb/miniaturist">The code is on GitHub.</a>
+          </p>
+          <p>
+            <strong>Built with DINOv3.</strong> The AI model includes DINOv3 by Meta.
+            <a href="https://github.com/Andymulb/miniaturist/blob/main/assets/dinov3-licence.md">Its licence</a> doesn’t allow its
+            use for weapons, military, nuclear or espionage purposes.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <a href="./legal.html#legal-notice">Legal notice (Impressum)</a>
+      <a href="./legal.html#privacy">Privacy</a>
+      <a href="./licences.txt">Licences of this page</a>
+    </footer>
+  </body>
+</html>

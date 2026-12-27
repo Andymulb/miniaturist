@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "./shadcn.css";
+@import "./look.css";
+
+/* The system decides between light and dark. */
+@custom-variant dark (@media (prefers-color-scheme: dark));
+/* A browser takes some of the height for itself. */
+@custom-variant short (@media (height < 760px));
+/* A phone held upright: the figure stands above its tools. */
+@custom-variant narrow (@media (width < 45rem));
+/* The same, or a phone on its side: the steps lie in one row, and the answers are short. */
+@custom-variant tight (@media (width < 45rem) or (height < 30rem));
+/* A finger needs 44 px. */
+@custom-variant touch (@media (pointer: coarse));
+
+/* The other typefaces for the name on the base, for the buttons that choose one. A browser loads them when it shows them.
+   Pacifico is cut down in the same way. The names Bitter and Quicksand are reserved for the unchanged files, so these two
+   come from where the program has them. */
+@font-face {
+  font-family: "Pacifico";
+  src: url("./fonts/pacifico.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bitter";
+  src: url("../../assets/fonts/bitter/Bitter[wght].ttf") format("truetype");
+  font-weight: 100 900;
+}
+@font-face {
+  font-family: "Quicksand";
+  src: url("../../assets/fonts/quicksand/Quicksand[wght].ttf") format("truetype");
+  font-weight: 300 700;
+}
+
+@theme inline {
+  --font-sans: "Rubik", system-ui, sans-serif;
+  --font-heading: var(--font-sans);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-soft: var(--destructive-soft);
+  --color-warning: var(--warning);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-stage: var(--stage);
+  --color-picture: var(--picture);
+  --color-mark-chosen: var(--mark-chosen);
+  --color-mark-warning: var(--mark-warning);
+  --color-mark-problem: var(--mark-problem);
+  --color-mark-ink: var(--mark-ink);
+
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: calc(var(--radius) - 1px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 2px);
+
+  /* 2xs: numbers on the scale and at rings. xs: second lines, notes. sm: everything else. md: titles of steps, the filled
+     button. base: the two answers. xl: dialogs. 3xl: start page. `cn` only knows names of this kind as sizes; it would take
+     others for colours. */
+  --text-2xs: 0.75rem;
+  --text-2xs--line-height: 1rem;
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.125rem;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.25rem;
+  --text-md: 0.9375rem;
+  --text-md--line-height: 1.25rem;
+  --text-base: 1rem;
+  --text-base--line-height: 1.375rem;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.625rem;
+  --text-3xl: 1.75rem;
+  --text-3xl--line-height: 2.125rem;
+}
+
+/* A soft shadow at the lower edge of a part that scrolls, as long as there is more below. */
+@utility more-below {
+  background:
+    linear-gradient(to top, var(--background) 30%, transparent) bottom / 100% 2.5rem no-repeat local,
+    linear-gradient(to top, color-mix(in oklab, var(--foreground) 14%, transparent), transparent) bottom / 100% 0.625rem
+      no-repeat scroll;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring;
+  }
+  html {
+    @apply font-sans;
+  }
+  body {
+    /* Numbers of equal width, so that they don't jump while a slider moves. */
+    @apply bg-background text-sm text-foreground tabular-nums antialiased;
+  }
+}

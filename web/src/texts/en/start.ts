@@ -1,0 +1,35 @@
+/** The start page: dropping files, and the list of figures. */
+export const start = {
+  title: "Turn a photo into a figure",
+  how: "Drop a photo here: of an animal, an object or a person.",
+  choose: "Choose photos",
+  hint: "Best with nothing cut off or hidden",
+  haveModel: "Already have a 3D model? Drop it here in the same way: PLY, STL, OBJ, GLB or 3MF.",
+  /** On a computer that can't make 3D models itself. */
+  onlyModels: {
+    title: "Prepare your 3D model for printing",
+    how: "Drop it here, with a photo of the original if you have one.",
+    choose: "Choose a 3D model",
+    hint: "PLY, STL, OBJ, GLB or 3MF",
+  },
+  isPrivate: "Everything stays on this computer.",
+  isPrivateThere: "Everything stays on the computer with Miniaturist.",
+  dropNew: "Drop to start a new figure",
+  dropLater: "One moment, the last files are still on their way",
+  dropAdd: (name: string) => `Drop to add this to “${name}”`,
+  list: "Your figures",
+  newFigure: "New figure",
+  dropHint: "Drop a photo or a 3D model on this page to start a new figure.",
+  noModel: "No 3D model yet",
+  damaged: "This project can’t be read",
+  passed: "Print check passed",
+  passedWith: (warnings: number) => (warnings === 1 ? "Passed, 1 warning" : `Passed, ${warnings} warnings`),
+  problems: (problems: number) => (problems === 1 ? "1 problem" : `${problems} problems`),
+  delete: (name: string) => `Delete ${name}`,
+  deleteTitle: (name: string) => `Delete “${name}” for good?`,
+  deleteWhat:
+    "The photos, the 3D models, the history and the exported files in the figure’s folder go too. This can’t be undone.",
+  deleteYes: "Delete for good",
+  deleteNo: "Keep it",
+  questionGone: "This request has already been answered or taken back.",
+}

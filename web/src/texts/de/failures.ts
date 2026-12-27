@@ -1,0 +1,63 @@
+import type { failures as english } from "../en/failures"
+
+export const failures: typeof english = {
+  changed: "Die Figur wurde gerade geändert, deshalb ist nichts passiert. Sieh sie dir an, wie sie jetzt ist.",
+  problem_gone: "Diese Stelle wurde gerade geändert. Das ist die neue Liste.",
+  noEffect: {
+    "close-hole": "Hier ist kein Loch. Klick in das Loch oder mach die Stelle größer.",
+    remove: "Hier ist kein Teil, das dünn genug zum Entfernen ist. Klick dorthin, wo es aus dem Körper kommt.",
+    "cut-flat": "Unter dieser Höhe ist nichts mehr.",
+    other: "Hier gab es nichts zu tun.",
+  },
+  no_room_for_name:
+    "Der Name passt nicht: Selbst mit den kleinsten Buchstaben, die sich drucken lassen, würde der Sockel zu lang. Nimm einen kürzeren Namen oder eine andere Schrift.",
+  off_base: "So steht kein Fuß auf dem Sockel.",
+  no_figure: "So, wie es jetzt ist, entsteht aus diesem 3D-Modell keine Figur.",
+  outOfRange: (what, from, to) => `${what}: Möglich sind ${from} bis ${to}.`,
+  ranges: {
+    brightness: "Helligkeit",
+    size_mm: "Größe",
+    height_mm: "Höhe",
+    turn: "Drehung",
+    margin_mm: "Von den Füßen zum Rand",
+    sink_mm: "Tiefe im Sockel",
+    tip_lengthwise: "Längs kippen",
+    tip_sideways: "Seitlich kippen",
+    length_mm: "Länge",
+    width_mm: "Breite",
+    move_mm: "Genaue Lage",
+    letter_mm: "Buchstabenhöhe",
+    name_length_mm: "Länge",
+    name_turn: "Richtung",
+    name_at_mm: "Genaue Lage",
+    relief_mm: "Erhaben um",
+    radius_mm: "Größe der Stelle",
+    amount_mm: "Menge",
+    strength: "Stärke",
+  },
+  value: "Dieser Wert",
+  letterMissing: (letter) => `In dieser Schrift gibt es kein „${letter}“. Wähl eine andere.`,
+  letterNowhere: (letter) => `In keiner Schrift gibt es ein „${letter}“. Schreib den Namen ohne dieses Zeichen.`,
+  tooLong: (length, highest) => `Bei dieser Höhe wäre die Figur ${length} lang. Möglich sind bis zu ${highest} Höhe.`,
+  no_subject: "Im Foto wurde kein Motiv gefunden. Markier es selbst.",
+  photo_refused:
+    "Das Foto zeigt anscheinend Nacktheit. Aus solchen Fotos macht Miniaturist kein 3D-Modell. Wenn das nicht stimmt, nimm ein anderes Foto.",
+  no_shape: "Die App hat im Foto keine Form erkannt. Nimm ein anderes, auf dem das Motiv ganz und deutlich zu sehen ist.",
+  no_colours: "Mit den Farben hat es nicht geklappt. Die Figur bleibt, wie sie ist.",
+  noSpace: (needed, free) =>
+    `Für das KI-Modell ist nicht genug Platz: Es braucht ${needed}, frei sind ${free}. Mach Platz auf der Festplatte und versuch es dann noch einmal.`,
+  not_loaded:
+    "Das KI-Modell ist nicht vollständig angekommen. Prüf die Internetverbindung und versuch es noch einmal: Es geht dort weiter, wo es aufgehört hat.",
+  not_this_computer:
+    "Um aus Fotos 3D-Modelle zu machen, muss Miniaturist auf einem Mac mit Apple-Chip und mindestens 16 GB Arbeitsspeicher laufen. Du kannst ein 3D-Modell hinzufügen, das woanders entstanden ist.",
+  stopped: "Das wurde abgebrochen, bevor es fertig war.",
+  no_project: "Diese Figur gibt es nicht mehr.",
+  cant_save: "Es ließ sich nichts speichern. Vielleicht ist die Festplatte voll.",
+  cut_off: "Die Verbindung zur App ist abgerissen. Falls deine letzte Änderung fehlt, mach sie noch einmal.",
+  other: (message) => `Die App meldet auf Englisch: ${message}`,
+  tooLarge: (file) => `${file} ist größer als 1 GB.`,
+  wrongFile: (file) => `${file} ist weder ein Foto noch ein 3D-Modell, das die App lesen kann.`,
+  kinds: "3D-Modelle: PLY, STL, OBJ, GLB, 3MF. Fotos: JPEG, PNG, WebP, TIFF, HEIC.",
+  damagedFile: (file) => `${file} ist beschädigt oder leer.`,
+  notReadable: (file) => `${file} lässt sich nicht öffnen. Ordner gehen nicht, nur Dateien.`,
+}

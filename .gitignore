@@ -1,0 +1,6 @@
+/target/
+/web/dist/
+/site/dist/
+/private/
+.DS_Store
+*.log

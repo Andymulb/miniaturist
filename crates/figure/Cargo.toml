@@ -1,0 +1,27 @@
+[package]
+name = "miniaturist-figure"
+description = "From a raw 3D model to a figure that can be printed"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+harfrust.workspace = true
+i_overlay.workspace = true
+kiddo.workspace = true
+manifold-rust.workspace = true
+miniaturist-geometry.workspace = true
+rayon.workspace = true
+schemars.workspace = true
+serde.workspace = true
+skrifa.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

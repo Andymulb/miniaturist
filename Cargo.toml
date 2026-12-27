@@ -1,0 +1,81 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.2.0"
+edition = "2024"
+rust-version = "1.95"
+license = "Apache-2.0"
+publish = false
+
+[workspace.dependencies]
+miniaturist-geometry = { path = "crates/geometry" }
+miniaturist-figure = { path = "crates/figure" }
+miniaturist-colours = { path = "crates/colours" }
+miniaturist-photo = { path = "crates/photo" }
+miniaturist-compare = { path = "crates/compare" }
+miniaturist-generate = { path = "crates/generate" }
+miniaturist-engine = { path = "crates/engine" }
+
+ab_glyph_rasterizer = "0.1.10"
+axum = "0.8.9"
+base64 = "0.23.1"
+# Exactly this version: another one might compute other numbers. The slow tests of crates/generate decide about it.
+candle-core = { version = "=0.11.1", features = ["metal"] }
+candle-metal-kernels = "=0.11.1"
+candle-nn = { version = "=0.11.1", features = ["metal"] }
+clap = { version = "4.6.10", features = ["string", "wrap_help"] }
+glam = { version = "0.34.4", features = ["serde"] }
+harfrust = "0.16.2"
+i_overlay = "9.4.0"
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "webp", "tiff"] }
+jiff = { version = "1.1.1", default-features = false, features = ["serde", "std", "tz-system", "tzdb-zoneinfo"] }
+kamadak-exif = "0.6.2"
+kiddo = "6.4.0"
+# Exactly this version: the library is young, and another one might join the same bodies in another way.
+manifold-rust = { version = "=0.19.10", features = ["parallel"] }
+nix = { version = "0.32.0", default-features = false }
+objc2-metal = "0.3.2"
+peak_alloc = "0.3.0"
+proptest = "1.12.0"
+quick-xml = "0.43.0"
+rayon = "1.12.0"
+rmcp = { version = "3.16.0", default-features = false, features = ["server", "transport-io"] }
+rust-embed = { version = "8.14.0", default-features = false }
+safetensors = "0.8.0"
+schemars = "1.2.3"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+serde_path_to_error = "0.1.20"
+sha2 = "0.11.3"
+skrifa = "0.50.0"
+tempfile = "3.27.0"
+thiserror = "2.0.21"
+tokio = "1.55.0"
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", default-features = false, features = ["fmt"] }
+unicode-normalization = "0.1.26"
+ureq = { version = "3.6.0", default-features = false }
+zip = { version = "9.10.0", default-features = false, features = ["deflate"] }
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+
+# The 3D work is slow without optimisation, so tests run optimised too.
+[profile.dev]
+opt-level = 2
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+opt-level = 3
+debug = false
+
+[profile.release]
+lto = "thin"
+codegen-units = 4
+strip = true

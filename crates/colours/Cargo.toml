@@ -1,0 +1,22 @@
+[package]
+name = "miniaturist-colours"
+description = "Which colour each bit of a figure gets in the print"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+kiddo.workspace = true
+miniaturist-figure.workspace = true
+miniaturist-geometry.workspace = true
+rayon.workspace = true
+schemars.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true

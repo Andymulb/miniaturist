@@ -1,0 +1,56 @@
+/** From a photo to a 3D model: the outline, the AI model, the drafts and the choice between them. */
+export const drafts = {
+  // Before it begins.
+  outline: "Is the outline right?",
+  outlineHow: "Everything inside the white line becomes the figure.",
+  cutOff: "The photo cuts something off. It will be missing in the figure.",
+  isSmall: "The subject is very small in this photo. One that shows it larger works better.",
+  whichPhoto: "The 3D model is made from the photo that you see. The others are compared with it later.",
+  whatYouGet: "You get 3 drafts to choose from.",
+  takes: (minutes: number) => (minutes === 1 ? "That takes about 1 minute." : `That takes about ${minutes} minutes.`),
+  make: "Make the 3D model",
+  ownModel: "I already have a 3D model",
+  nothing: "What should become a figure?",
+  nothingHow: "Add a photo of it. If you have a 3D model already, that works too.",
+  choosePhotos: "Choose photos",
+  chooseModel: "Choose the 3D model",
+  missing: "The 3D model is still missing",
+  tookBack: "The 3D model was taken back.",
+  // The AI model. `size` is like "10 GB".
+  loads: (size: string) => `First, Miniaturist loads its AI model once: about ${size}.`,
+  /** The words in the middle lead to the licence. */
+  licence: ["It includes DINOv3 by Meta. By loading it, you accept its ", "licence", ". Meta doesn’t allow its use for weapons, military, nuclear or espionage purposes."],
+  load: "Load it and make the 3D model",
+  loadsColours: (size: string) => `For that, Miniaturist loads about ${size} once.`,
+  loadColours: "Load it and make the colours",
+  loaded: (done: string, all: string) => `${done} of ${all} are here.`,
+  // While it works.
+  making: (draft: number, last: number) => `Draft ${draft} of ${last} is being made`,
+  finishing: (draft: number) => `Draft ${draft} is being finished`,
+  left: (minutes: number) => (minutes === 1 ? "About 1 more minute." : `About ${minutes} more minutes.`),
+  canClose: "You can close this window, the work goes on.",
+  waits: "Another 3D model comes first. This one begins by itself.",
+  // The choice.
+  choose: "Which draft fits best?",
+  chooseHow:
+    "Turn the drafts. Compare the pose with the photo, and count legs, ears and tails, from behind and from the side too: the app doesn’t notice an extra or a missing one, or a missing back. Face and fur only come in the next step.",
+  draft: (draft: number) => `Draft ${draft}`,
+  isMade: "is being made",
+  isNext: "waiting",
+  inUse: "your figure now",
+  isLoose: "A large piece is loose",
+  rounds: "Which drafts you see",
+  round: (first: number, last: number) => (first === last ? `Draft ${first}` : `Drafts ${first} to ${last}`),
+  finish: (draft: number) => `Finish draft ${draft}`,
+  finishNone: "Finish the chosen draft",
+  stopsRest: "Then no more drafts are made.",
+  more: "Make 3 more drafts",
+  toPhoto: "Back to the photo",
+  toDrafts: "Back to the drafts",
+  keep: "Keep the figure as it is",
+  // Elsewhere: the list of figures, step 1, the filled button.
+  waiting: (drafts: number) => (drafts === 1 ? "1 draft is ready" : `${drafts} drafts to choose from`),
+  chooseOther: "Choose another draft",
+  fromPhoto: "Make one from the photo",
+  madeFrom: (draft: number, photo: string) => `Draft ${draft} from ${photo}`,
+}

@@ -1,0 +1,35 @@
+import type { start as english } from "../en/start"
+
+export const start: typeof english = {
+  title: "Mach aus einem Foto eine Figur",
+  how: "Zieh ein Foto hierher: von einem Tier, einem Gegenstand oder einem Menschen.",
+  choose: "Fotos auswählen",
+  hint: "Am besten eins, auf dem nichts abgeschnitten oder verdeckt ist",
+  haveModel: "Du hast schon ein 3D-Modell? Zieh es genauso hierher: PLY, STL, OBJ, GLB oder 3MF.",
+  onlyModels: {
+    title: "Bereite dein 3D-Modell für den Druck vor",
+    how: "Zieh es hierher, am besten mit einem Foto vom Original.",
+    choose: "3D-Modell auswählen",
+    hint: "PLY, STL, OBJ, GLB oder 3MF",
+  },
+  isPrivate: "Alles bleibt auf diesem Computer.",
+  isPrivateThere: "Alles bleibt auf dem Computer mit Miniaturist.",
+  dropNew: "Loslassen, um eine neue Figur anzulegen",
+  dropLater: "Einen Moment, die letzten Dateien sind noch unterwegs",
+  dropAdd: (name) => `Loslassen, um das zu „${name}“ hinzuzufügen`,
+  list: "Deine Figuren",
+  newFigure: "Neue Figur",
+  dropHint: "Zieh ein Foto oder ein 3D-Modell auf diese Seite, um eine neue Figur anzufangen.",
+  noModel: "Noch kein 3D-Modell",
+  damaged: "Dieses Projekt lässt sich nicht lesen",
+  passed: "Druckprüfung bestanden",
+  passedWith: (warnings) => (warnings === 1 ? "Bestanden, 1 Warnung" : `Bestanden, ${warnings} Warnungen`),
+  problems: (problems) => (problems === 1 ? "1 Problem" : `${problems} Probleme`),
+  delete: (name) => `${name} löschen`,
+  deleteTitle: (name) => `„${name}“ endgültig löschen?`,
+  deleteWhat:
+    "Auch die Fotos, die 3D-Modelle, der Verlauf und die exportierten Dateien im Ordner der Figur werden gelöscht. Das lässt sich nicht rückgängig machen.",
+  deleteYes: "Endgültig löschen",
+  deleteNo: "Behalten",
+  questionGone: "Diese Anfrage wurde schon beantwortet oder zurückgezogen.",
+}

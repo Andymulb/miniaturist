@@ -1,0 +1,96 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg" />
+  <img src="assets/logo-light.svg" width="56" height="56" alt="" />
+</picture>
+
+# Miniaturist
+
+[Project page](https://andymulb.github.io/miniaturist/) · [Legal notice (Impressum)](https://andymulb.github.io/miniaturist/legal.html)
+
+Turns photos into 3D figures and checks whether they can be printed, on your own Mac. In one colour, in up to 4 filaments or in full colour for a print service.
+
+**Measured, or marked as a guess.** Miniaturist compares every figure with the photo and measures whether it can be printed. What it can't measure, it marks as a guess.
+
+![A photo of a brown horse, the figure of it in full colour, and the same figure in brown, black and beige filament](assets/pictures/horse.jpg)
+
+*Left the photo, then the figure in full colour and in three filaments, as the app shows them. Made by AI from this one photo, in about 6 minutes on an M4 Pro. Not printed.*
+
+![The app shows a deer with rings around its thin legs and antlers, and asks about 5.2 mm that the photo doesn't show](assets/pictures/check.jpg)
+
+*What could break has a ring. What the photo doesn't settle has a question mark.*
+
+> **Unfinished.** The whole way works, from a photo to the print file. But figures have only been printed in one colour so far, none in several, and no limit of the checks has been confirmed by a real print. If you print a figure, please [tell us how it went](https://github.com/Andymulb/miniaturist/issues/new/choose).
+
+## What you need
+
+- A Mac with an Apple chip and macOS 14 or newer.
+- 16 GB of memory. **Nobody has tried it with 16 GB yet**: on a larger Mac, the AI model alone took up to 6 GB. A Mac with 8 GB can only work with 3D models that you have already.
+- 12 GB of free disk space. The first time, Miniaturist loads its AI model, about 10 GB. Colours from the photo need 3.5 GB more, which it only loads if you want them.
+
+## Install it
+
+Paste this line into Terminal. It needs no administrator password, installs Miniaturist and opens it.
+
+```sh
+curl -fsSL https://github.com/Andymulb/miniaturist/releases/latest/download/install.sh | sh
+```
+
+Terminal may say "Possible malware, Paste blocked", because the line comes from a web page. "Paste Anyway" goes on. [The script](scripts/install.sh) is short, so you can read it first. Don't load the archive by hand: macOS probably blocks it then, because Apple hasn't signed it.
+
+- **Update:** the same line again. To hear of new versions, choose Watch, then Custom, then Releases on GitHub.
+- **Remove:** `miniaturist uninstall`. Only your projects stay.
+
+There is no package on crates.io, npm, PyPI or Homebrew. You can also [build it from source](docs/more.md#build-it-from-source).
+
+## Use it
+
+`miniaturist` opens the app in the browser, in English or German. Drop a photo there that shows the whole subject, or a 3D model that you have already.
+
+1. **Photo and model.** Miniaturist cuts out the subject and makes three drafts. You choose one, and it gets finished.
+2. **Check and repair.** It shows where the figure differs from the photo and where it could break, and suggests repairs.
+3. **Base and name.** It stands the figure on a base, with a name if you like.
+4. **Colours.** Any one colour, a few filaments, or full colour.
+5. **Export.** A 3MF and an STL for your slicer, or a ZIP for a print service. Nothing is ordered.
+
+On a Mac with an M4 Pro, three drafts took about 4 minutes and the finished model 1 to 5. Colours take a few minutes more.
+
+## What it can't do
+
+- **One photo shows one side.** The rest is made up by an AI model: its shape, its colours, and all depth. The app compares outlines, so it can't judge a face either.
+- **Some drafts are bad:** 14 of 81 of animals and things in our trials. Count legs, ears and tails, from behind too. If none is good, make three more.
+- **People work, but don't become lifelike.** Faces keep their main features, and fingers grow together. [What we tried](docs/more.md#photos-of-people)
+- **Soft fur gets patchy** with few filaments.
+- **No nudity.** A small check refuses photos that seem to show it. There is no switch for it, and it stores and reports nothing.
+
+**How often does it find a fault?** On 156 computer-made photos with known faults, it found 96 % of the parts that were 3 mm too short on a figure of 7 cm and could be seen in the outline, and 70 % of those that were 2 mm too short. It raised a false alarm for 7 % of the figures without a fault. [More about that](docs/more.md#how-well-it-compares)
+
+## With AI agents, or without a mouse
+
+```sh
+miniaturist connect claude    # lets Claude Code do all of this, "codex" is for Codex
+miniaturist help              # shows what the command line can do
+```
+
+Then ask your agent, for example: "Make a 7 cm figure from luna.jpg with Miniaturist, and tell me whether I can print it." It has to ask you before it exports, deletes for good or loads the AI model. This protects against mistakes. An agent that may run any command on your Mac could get around it.
+
+[docs/more.md](docs/more.md) shows the most useful commands, and how other computers in your network can use the app.
+
+## Your photos and you
+
+- Your photos stay on your computer. If an agent looks at pictures of them, they go to the company that runs it. The program connects to GitHub to install, and to Hugging Face to load the AI model. Both see your IP address. There is no account and no tracking.
+- Only use photos that you may use, and ask people before you make a figure of them.
+- The checks measure the file. They don't promise a good print, so look at the preview of your slicer. The figures aren't meant as toys, for food, or for anything that has to be safe. Whoever sells figures is responsible for them.
+
+## How it's made
+
+Most of the code was written by AI agents, directed by a person. [docs/design.md](docs/design.md) explains how the parts fit together. This is a private project.
+
+Something doesn't work, or you have printed a figure? [Tell us](https://github.com/Andymulb/miniaturist/issues/new/choose). If you want to help, read [CONTRIBUTING.md](CONTRIBUTING.md) first. For a security hole, see [SECURITY.md](SECURITY.md).
+
+## Licence and pictures
+
+[Apache License 2.0](LICENSE), without any warranty as far as the law allows. The name and the logo are not part of it, see [TRADEMARK.md](TRADEMARK.md). `miniaturist licences` shows the licences of everything that comes along.
+
+**Built with DINOv3.** The AI model includes DINOv3 by Meta. By loading it, you accept [its licence](assets/dinov3-licence.md), which doesn't allow its use for weapons, military, nuclear or espionage purposes.
+
+The photos are [Horse posing in the grass](https://commons.wikimedia.org/wiki/File%3AHorse_posing_in_the_grass.jpg) and [Fallow deer posing in the grass](https://commons.wikimedia.org/wiki/File%3AFallow_deer_posing_in_the_grass.jpg) from Wikimedia Commons, both CC0. So are the pictures of the figures, as far as we have any rights in them.

@@ -1,0 +1,74 @@
+/* What the app and the project page (`site/`) have in common: the typeface and the colours. */
+
+/* Rubik, cut down to the letters of English and German and to the weights 400 to 600. See README.md. */
+@font-face {
+  font-family: "Rubik";
+  src: url("./fonts/rubik.woff2") format("woff2");
+  font-weight: 400 600;
+  font-display: block;
+}
+
+/* Lagoon: a clear petrol on white and cool greys, so that the warm grey figure stands out. The stage reads its colours as
+   hex, so keep them hex. Every pair of text and ground has a contrast of at least 4.5, fields and marks of at least 3.
+   `--border` only divides. */
+:root {
+  color-scheme: light dark;
+  --radius: 0.375rem;
+  --background: #ffffff;
+  --foreground: #0f1a1f;
+  --card: #ffffff;
+  --popover: #ffffff;
+  --primary: #00727f;
+  --primary-foreground: #ffffff;
+  --secondary: #f1f5f6;
+  --muted: #f1f5f6;
+  --muted-foreground: #4c5d65;
+  --accent: #d3f0f5;
+  --destructive: #b3261a;
+  --destructive-soft: #fde8e5;
+  --warning: #8a5000;
+  --border: #d3dcdf;
+  --input: #7a8a91;
+  --ring: #00727f;
+  /* Behind the figure. */
+  --stage: #e8edef;
+  --mat-floor: #d5e8ec;
+  --mat-line: #00727f4d;
+  /* Behind a small picture of a figure. The engine draws it on light grey, which takes on this colour. */
+  --picture: #e8edef;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #13191c;
+    --foreground: #edf3f5;
+    --card: #13191c;
+    --popover: #1c2428;
+    --primary: #46c7d6;
+    --primary-foreground: #04222a;
+    --secondary: #20292d;
+    --muted: #20292d;
+    --muted-foreground: #a5b5bc;
+    --accent: #10444d;
+    --destructive: #ff9a8a;
+    --destructive-soft: #482420;
+    --warning: #f2b84f;
+    --border: #35424a;
+    --input: #7b8d95;
+    --ring: #46c7d6;
+    --stage: #29343a;
+    --mat-floor: #0f4651;
+    --mat-line: #46c7d666;
+    --picture: #b9c5ca;
+  }
+}
+
+/* Marks on the figure and on photos look the same in both modes: the bright colours of the dark mode would vanish on
+   the grey figure. */
+:root {
+  --mark-chosen: #00727f;
+  --mark-warning: #8a5000;
+  --mark-problem: #b3261a;
+  /* The dark border of white lines. */
+  --mark-ink: #0f1a1f;
+}

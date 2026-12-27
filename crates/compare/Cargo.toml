@@ -1,0 +1,23 @@
+[package]
+name = "miniaturist-compare"
+description = "Measures how well a figure matches photos of its subject"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+glam.workspace = true
+image.workspace = true
+miniaturist-geometry.workspace = true
+rayon.workspace = true
+schemars.workspace = true
+serde.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
+
+[lints]
+workspace = true
