@@ -4,17 +4,24 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
     <meta name="color-scheme" content="light dark" />
-    <title>Miniaturist: 3D-Figuren aus Fotos, gemessen oder als Vermutung markiert</title>
+    <title>Miniaturist: aus einem Foto eine 3D-Figur zum Drucken, auf deinem Mac</title>
     <meta
       name="description"
-      content="Kostenlose App für den Mac, die aus Fotos 3D-Figuren macht und prüft, ob sie sich drucken lassen. Unfertig und quelloffen."
+      content="Kostenlose, quelloffene App für den Mac. Sie vergleicht die Figur mit deinem Foto, zeigt, wo sie für den Druck zu dünn sein könnte, und verstärkt sie."
     />
     <link rel="canonical" href="https://andymulb.github.io/miniaturist/de/" />
     <link rel="alternate" hreflang="en" href="https://andymulb.github.io/miniaturist/" />
     <link rel="alternate" hreflang="de" href="https://andymulb.github.io/miniaturist/de/" />
-    <meta property="og:title" content="Miniaturist" />
-    <meta property="og:description" content="Macht aus Fotos 3D-Figuren und prüft, ob sie sich drucken lassen." />
+    <link rel="alternate" hreflang="x-default" href="https://andymulb.github.io/miniaturist/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://andymulb.github.io/miniaturist/de/" />
+    <meta property="og:site_name" content="Miniaturist" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:title" content="Aus einem Foto eine 3D-Figur zum Drucken" />
+    <meta property="og:description" content="Auf deinem eigenen Mac, kostenlos und quelloffen. Gemessen oder als Vermutung markiert." />
     <meta property="og:image" content="https://andymulb.github.io/miniaturist/share.jpg" />
+    <meta property="og:image:alt" content="Das Foto eines braunen Pferds und die 3D-Figur daraus, in Vollfarbe und in drei Filamenten, wie die App sie zeigt" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="../../web/public/icon.svg" type="image/svg+xml" />
     <script src="/live.js"></script>
     <link rel="stylesheet" href="../page.css" />
@@ -35,10 +42,12 @@
 
     <main id="content">
       <section class="hero">
-        <h1><span class="sure">Gemessen</span> oder als <span class="guess">Vermutung</span> markiert</h1>
+        <h1>Aus einem Foto eine 3D-Figur zum Drucken</h1>
         <div>
           <p>
-            Miniaturist macht aus Fotos 3D-Figuren und prüft, ob sie sich drucken lassen, auf deinem eigenen Mac. Kostenlos und quelloffen.
+            <strong><span class="sure">Gemessen</span> oder als <span class="guess">Vermutung</span> markiert:</strong> Miniaturist
+            vergleicht die Figur mit deinem Foto, zeigt, wo sie für den Druck zu dünn sein könnte, und verstärkt sie. Auf deinem
+            eigenen Mac, kostenlos und quelloffen.
           </p>
           <p class="links">
             <a class="button" href="#install">Installieren</a>
@@ -52,6 +61,10 @@
 
         <div class="room">
           <div class="stage" data-label="Das Pferd als 3D-Figur. Pfeiltasten drehen es, Plus und Minus zoomen."></div>
+          <button type="button" class="pane result in-photo" data-go="colours">
+            <img src="../example/full.jpg" width="1200" height="800" alt="Die fertige Figur in Vollfarbe, auf einem Sockel mit dem Namen Luna" />
+            Das Ergebnis
+          </button>
           <p class="pane note" role="status" hidden>
             <span class="in-model">Diese Seite zeigt das Foto nicht. Ihre Form ist geraten.</span>
             <span class="in-colours">Diese Seite zeigt das Foto nicht. Ihre Farben sind geraten.</span>

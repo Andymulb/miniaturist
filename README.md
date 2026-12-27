@@ -5,15 +5,15 @@
 
 # Miniaturist
 
-[Project page](https://andymulb.github.io/miniaturist/) · [Legal notice (Impressum)](https://andymulb.github.io/miniaturist/legal.html)
-
-Turns photos into 3D figures and checks whether they can be printed, on your own Mac. In one colour, in up to 4 filaments or in full colour for a print service.
-
-**Measured, or marked as a guess.** Miniaturist compares every figure with the photo and measures whether it can be printed. What it can't measure, it marks as a guess.
+**Turn one photo into a 3D figure to print, on your own Mac.** Free and open source, without an account.
 
 ![A photo of a brown horse, the figure of it in full colour, and the same figure in brown, black and beige filament](assets/pictures/horse.jpg)
 
 *Left the photo, then the figure in full colour and in three filaments, as the app shows them. Made by AI from this one photo, in about 6 minutes on an M4 Pro. Not printed.*
+
+**Measured, or marked as a guess.** Miniaturist compares every figure with the photo, shows where it may be too thin to print, and strengthens it. What it can't measure, it marks as a guess. You print in one colour, in up to 4 filaments, or in full colour through a print service.
+
+[Turn the example around in your browser](https://andymulb.github.io/miniaturist/) · [Install it](#install-it) · [Deutsch](https://andymulb.github.io/miniaturist/de/) · [Legal notice (Impressum)](https://andymulb.github.io/miniaturist/legal.html)
 
 ![The app shows a deer with rings around its thin legs and antlers, and asks about 5.2 mm that the photo doesn't show](assets/pictures/check.jpg)
 
@@ -24,7 +24,7 @@ Turns photos into 3D figures and checks whether they can be printed, on your own
 ## What you need
 
 - A Mac with an Apple chip and macOS 14 or newer.
-- 16 GB of memory. **Nobody has tried it with 16 GB yet**: on a larger Mac, the AI model alone took up to 6 GB. A Mac with 8 GB can only work with 3D models that you have already.
+- 16 GB of memory. **Nobody has tried it with 16 GB yet**: on a larger Mac, the AI model alone took up to 6 GB. If you have such a Mac, you would be the first: [tell us how it went](https://github.com/Andymulb/miniaturist/issues/new/choose). A Mac with 8 GB can only work with 3D models that you have already.
 - 12 GB of free disk space. The first time, Miniaturist loads its AI model, about 10 GB. Colours from the photo need 3.5 GB more, which it only loads if you want them.
 
 ## Install it

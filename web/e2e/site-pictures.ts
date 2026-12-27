@@ -2,6 +2,7 @@
  * Draws the pictures of the project page with the page itself: one for each step, for browsers without 3D, and the one
  * that shows up where somebody shares a link. `npm run site:pictures`, after a new example or a new look.
  */
+import { readFileSync } from "node:fs"
 import { join } from "node:path"
 
 import { chromium } from "@playwright/test"
@@ -27,7 +28,7 @@ async function open(path: string, height: number, look: string) {
   return { page, step }
 }
 
-const bare = ".under, .note { display: none !important }"
+const bare = ".under, .note, .result { display: none !important }"
 for (const [path, language] of [["", "en"], ["de/", "de"]]) {
   const { page, step } = await open(path, 800, bare)
   const draw = async (file: string) =>
@@ -46,14 +47,28 @@ for (const [path, language] of [["", "en"], ["de/", "de"]]) {
   }
 }
 
-const { page, step } = await open("", 630, `${bare} .example .room { left: 430px }
-  .example h2, .steps, .source, .more { visibility: hidden }
-  .bar { position: fixed; z-index: 10; left: 20px; top: 190px } .bar nav { display: none }
-  .bar .name { font-size: 40px; gap: 18px } .bar .name svg { width: 40px; height: 40px }
-  .hero { position: fixed; z-index: 10; left: 40px; top: 260px; width: 370px; display: block }
-  .hero h1, .hero .links { display: none } .hero p { font-size: 26px; line-height: 1.4 }`)
-await step("colours", "full")
-await page.screenshot({ path: join(SITE, "public/share.jpg"), type: "jpeg", quality: 82 })
+// The photo beside what the app shows. The words keep anybody from taking a picture of the screen for a print.
+const page = await browser.newPage({ viewport: { width: 1280, height: 640 }, colorScheme: "light" })
+await page.goto(server.resolvedUrls!.local[0])
+const three = `data:image/jpeg;base64,${readFileSync(join(SITE, "../assets/pictures/horse.jpg"), "base64")}`
+await page.evaluate((three) => {
+  const logo = document.querySelector(".bar svg")!.outerHTML
+  document.body.innerHTML = `<img src="${three}" alt="">
+    ${["Photo", "On the screen: full colour", "On the screen: 3 filaments"].map((it) => `<b>${it}</b>`).join("")}
+    <h1>Turn one photo into a 3D figure to print</h1><p>On your own Mac. Free and open source.</p>
+    <div class="name">${logo} Miniaturist</div>`
+}, three)
+await page.addStyleTag({
+  content: `body { position: relative; margin: 0; padding: 0; height: 640px; overflow: hidden }
+    img { display: block; width: 1280px; height: 427px }
+    b { position: absolute; top: 381px; padding: 4px 12px; border-radius: 8px; font-size: 20px; font-weight: 500; background: var(--background) }
+    b:nth-of-type(1) { left: 16px } b:nth-of-type(2) { left: 443px } b:nth-of-type(3) { left: 869px }
+    h1 { position: absolute; left: 48px; top: 478px; font-size: 42px } p { position: absolute; left: 48px; top: 545px; font-size: 27px }
+    .name { position: absolute; right: 48px; top: 502px; font-size: 32px; display: flex; align-items: center; gap: 14px } .name svg { width: 52px; height: 52px }`,
+})
+await page.evaluate(() => document.fonts.ready)
+await page.waitForTimeout(500)
+await page.screenshot({ path: join(SITE, "public/share.jpg"), type: "jpeg", quality: 88 })
 
 await browser.close()
 await server.close()
