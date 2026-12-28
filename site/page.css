@@ -162,6 +162,12 @@ h1 {
   font-size: 1.125rem;
 }
 
+.hero .needs {
+  margin-top: 0.5rem;
+  font-size: 0.9375rem;
+  color: var(--muted-foreground);
+}
+
 .links {
   display: flex;
   flex-wrap: wrap;
@@ -204,6 +210,10 @@ h1 {
     align-items: end;
     padding-block: 1.25rem 1.75rem;
   }
+}
+
+.printed {
+  padding-bottom: 2.5rem;
 }
 
 /* The example: without 3D, one picture after the other. */
@@ -285,7 +295,6 @@ h1 {
   border-color: var(--warning);
 }
 
-.printed,
 .animals,
 .film {
   padding-top: 2.5rem;
