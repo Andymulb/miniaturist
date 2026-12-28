@@ -46,7 +46,7 @@
         ],
         "diameter_mm": 2.441,
         "height_mm": 1.89,
-        "id": "thin-leg-1-a6c9",
+        "id": "thin-leg-1-2f6d",
         "problem": "thin_leg",
         "repair": {
           "action": "thicken",
@@ -67,7 +67,7 @@
           9.9,
           28.29
         ],
-        "id": "thin-part-1-a6c9",
+        "id": "thin-part-1-2f6d",
         "length_mm": 13.6,
         "problem": "thin_part",
         "repair": {
@@ -91,7 +91,7 @@
           6.5,
           30.89
         ],
-        "id": "thin-part-2-a6c9",
+        "id": "thin-part-2-2f6d",
         "length_mm": 12.4,
         "problem": "thin_part",
         "repair": {
@@ -115,7 +115,7 @@
           9.1,
           6.49
         ],
-        "id": "thin-part-3-a6c9",
+        "id": "thin-part-3-2f6d",
         "length_mm": 4,
         "problem": "thin_part",
         "repair": {
@@ -185,6 +185,6 @@
     ],
     "is_matched": true,
     "photo": "photo-1",
-    "shows": 0.447
+    "shows": 0.446
   }
 }

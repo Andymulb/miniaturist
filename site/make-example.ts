@@ -1,10 +1,11 @@
 /**
  * Makes the example of the project page out of a project of the app, small enough for a phone:
  *
- *   MINIATURIST_HOME=<folder> miniaturist new Pip penguin.jpg
- *   MINIATURIST_HOME=<folder> miniaturist drafts pip
+ *   MINIATURIST_HOME=<folder> miniaturist new Yuki penguin.jpg
+ *   MINIATURIST_HOME=<folder> miniaturist drafts yuki
  *   MINIATURIST_HOME=<folder> miniaturist finish 3 --colours
- *   MINIATURIST_HOME=<folder> node site/make-example.ts pip 45 black,white,pink
+ *   MINIATURIST_HOME=<folder> miniaturist base --font round
+ *   MINIATURIST_HOME=<folder> node site/make-example.ts yuki 45 black,white,pink
  *
  * The number is the height in mm. The filaments may be left out: then the app chooses them. The program does the rest here as anybody could: repair, base, name and colours. Afterwards
  * `npm run site:pictures` in `web` draws the pictures for browsers without 3D. The photo has to be free to use: it becomes public.
