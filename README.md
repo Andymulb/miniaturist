@@ -11,6 +11,10 @@
 
 *Left the photo, then the figure in full colour and in three filaments, as the app shows them. Made by AI from this one photo.*
 
+![The photo of the penguin, and beside it the printed figure on a wooden table, on a black base with the name Yuki in yellow](assets/pictures/printed.jpg)
+
+*And printed: 5 cm high with its base, in black, white and yellow filament. The white looks bluish in the light from the window. The eyes, the chin line and parts of the white were coloured by hand in the app.*
+
 **Measured, or marked as a guess.** Miniaturist compares every figure with the photo, shows where it may be too thin to print, and can strengthen it there. What it can't measure, it marks as a guess. You print in one colour, in up to 4 filaments, or in full colour through a print service.
 
 [Watch the film (2 minutes)](https://andymulb.github.io/miniaturist/#film) · [Turn the example around in your browser](https://andymulb.github.io/miniaturist/) · [Install it](#install-it) · [Deutsch](https://andymulb.github.io/miniaturist/de/) · [Legal notice (Impressum)](https://andymulb.github.io/miniaturist/legal.html)

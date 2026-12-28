@@ -285,6 +285,7 @@ h1 {
   border-color: var(--warning);
 }
 
+.printed,
 .animals,
 .film {
   padding-top: 2.5rem;
@@ -301,6 +302,7 @@ h1 {
   margin: 0;
 }
 
+.printed img,
 .animals img {
   display: block;
   width: 100%;
@@ -314,6 +316,7 @@ h1 {
   font-weight: 500;
 }
 
+.printed h2,
 .animals h2,
 .film h2 {
   margin-bottom: 0.75rem;
