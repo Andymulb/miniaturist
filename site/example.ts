@@ -305,6 +305,14 @@ for (const button of document.querySelectorAll<HTMLElement>("[data-copy]")) {
   })
 }
 
+// The menu of the phone knows the way to the Mac. Where it is missing, the link starts a mail.
+document.querySelector(".button.on-phone")!.addEventListener("click", (event) => {
+  if (!navigator.share) return
+  event.preventDefault()
+  // Closing the menu again is no fault.
+  navigator.share({ title: "Miniaturist", url: new URL("#install", location.href).href }).catch(() => {})
+})
+
 if (document.documentElement.classList.contains("live")) {
   try {
     begin()

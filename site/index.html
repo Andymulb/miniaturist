@@ -44,15 +44,18 @@
       <section class="hero">
         <h1>Turn one photo into a 3D figure to print</h1>
         <div>
+          <p>Give Miniaturist a photo and get a file for your 3D printer or a print service.</p>
           <p>
-            <strong><span class="sure">Measured</span>, or marked as a <span class="guess">guess</span>:</strong> Miniaturist
+            <strong><span class="sure">Measured</span>, or marked as a <span class="guess">guess</span>:</strong> the app
             compares the figure with your photo, shows where it may be too thin to print, and can strengthen it there. On your own
             Mac, free and open source.
           </p>
           <p class="links">
-            <a class="button" href="#install">Install it</a>
+            <a class="button on-mac" href="#install">Install it</a>
+            <a class="button on-phone" href="mailto:?subject=Miniaturist&amp;body=https://andymulb.github.io/miniaturist/%23install">Send the link to my Mac</a>
             <a href="#film">Watch the film</a>
           </p>
+          <p class="needs on-phone">Miniaturist runs on a Mac, not on a phone.</p>
           <p class="needs">For a Mac with an Apple chip and 16&nbsp;GB of memory. Loads about 10&nbsp;GB the first time.</p>
           <p class="needs">Read about it on <a href="https://3druck.com/en/programs/miniaturist-free-mac-app-turns-a-photo-into-a-3d-figure-and-checks-it-for-areas-that-are-too-thin-16168282/">3Druck.com</a>.</p>
         </div>
@@ -280,11 +283,19 @@
 
         <section id="install">
           <h2>Install it</h2>
-          <p>Paste this line into Terminal. It needs no administrator password, installs Miniaturist and opens it.</p>
-          <div class="command">
-            <pre tabindex="0"><code id="line">curl -fsSL https://github.com/Andymulb/miniaturist/releases/latest/download/install.sh | sh</code></pre>
-            <button type="button" data-copy="line" data-done="Copied" hidden>Copy</button>
-          </div>
+          <ol>
+            <li>
+              Copy this line:
+              <div class="command">
+                <pre tabindex="0"><code id="line">curl -fsSL https://github.com/Andymulb/miniaturist/releases/latest/download/install.sh | sh</code></pre>
+                <button type="button" data-copy="line" data-done="Copied" hidden>Copy</button>
+              </div>
+            </li>
+            <li>Open Terminal: press Command and Space, type “Terminal” and press Return.</li>
+            <li>Paste the line with Command and V, and press Return. Miniaturist then opens in your browser.</li>
+          </ol>
+          <p>It needs no administrator password. To open it again later, type <code>miniaturist</code> in a new Terminal window.</p>
+          <p>You need:</p>
           <ul>
             <li>A Mac with an Apple chip and macOS 14 or newer</li>
             <li>16&nbsp;GB of memory. <strong>Nobody has tried it with 16&nbsp;GB yet.</strong></li>

@@ -44,15 +44,18 @@
       <section class="hero">
         <h1>Aus einem Foto eine 3D-Figur zum Drucken</h1>
         <div>
+          <p>Gib Miniaturist ein Foto, und du bekommst eine Datei für deinen 3D-Drucker oder einen Druckdienst.</p>
           <p>
-            <strong><span class="sure">Gemessen</span> oder als <span class="guess">Vermutung</span> markiert:</strong> Miniaturist
+            <strong><span class="sure">Gemessen</span> oder als <span class="guess">Vermutung</span> markiert:</strong> Die App
             vergleicht die Figur mit deinem Foto, zeigt, wo sie für den Druck zu dünn sein könnte, und verstärkt sie dort auf
             Wunsch. Auf deinem eigenen Mac, kostenlos und quelloffen.
           </p>
           <p class="links">
-            <a class="button" href="#install">Installieren</a>
+            <a class="button on-mac" href="#install">Installieren</a>
+            <a class="button on-phone" href="mailto:?subject=Miniaturist&amp;body=https://andymulb.github.io/miniaturist/de/%23install">Link an meinen Mac schicken</a>
             <a href="#film">Film ansehen</a>
           </p>
+          <p class="needs on-phone">Miniaturist läuft auf dem Mac, nicht auf dem Handy.</p>
           <p class="needs">Für einen Mac mit Apple-Chip und 16&nbsp;GB Arbeitsspeicher. Lädt beim ersten Mal etwa 10&nbsp;GB.</p>
           <p class="needs">Bericht bei <a href="https://3druck.com/programme/miniaturist-kostenlose-mac-app-macht-aus-einem-foto-eine-3d-figur-und-prueft-sie-auf-zu-duenne-stellen-16168282/">3Druck.com</a>.</p>
         </div>
@@ -274,11 +277,19 @@
 
         <section id="install">
           <h2>Installieren</h2>
-          <p>Füg diese Zeile ins Terminal ein. Sie braucht kein Administratorpasswort, installiert die App und öffnet sie.</p>
-          <div class="command">
-            <pre tabindex="0"><code id="line">curl -fsSL https://github.com/Andymulb/miniaturist/releases/latest/download/install.sh | sh</code></pre>
-            <button type="button" data-copy="line" data-done="Kopiert" hidden>Kopieren</button>
-          </div>
+          <ol>
+            <li>
+              Kopier diese Zeile:
+              <div class="command">
+                <pre tabindex="0"><code id="line">curl -fsSL https://github.com/Andymulb/miniaturist/releases/latest/download/install.sh | sh</code></pre>
+                <button type="button" data-copy="line" data-done="Kopiert" hidden>Kopieren</button>
+              </div>
+            </li>
+            <li>Öffne das Terminal: Drück Befehl und Leertaste, tipp „Terminal“ und drück die Eingabetaste.</li>
+            <li>Füg die Zeile mit Befehl und V ein und drück die Eingabetaste. Miniaturist öffnet sich dann im Browser.</li>
+          </ol>
+          <p>Ein Administratorpasswort braucht es nicht. Später öffnest du die App wieder, indem du <code>miniaturist</code> in ein neues Terminalfenster tippst.</p>
+          <p>Du brauchst:</p>
           <ul>
             <li>Ein Mac mit Apple-Chip und macOS 14 oder neuer</li>
             <li>16&nbsp;GB Arbeitsspeicher. <strong>Mit 16&nbsp;GB hat sie noch niemand versucht.</strong></li>

@@ -44,7 +44,7 @@ test.each([
 })
 
 test("the line that installs is that of the README", () => {
-  const line = read("README.md").match(/^curl .+$/m)![0]
+  const line = read("README.md").match(/^ *(curl .+)$/m)![1]
   expect(pages.en).toContain(line)
   expect(pages.de).toContain(line)
 })

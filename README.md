@@ -37,11 +37,16 @@
 
 ## Install it
 
-Paste this line into Terminal. It needs no administrator password, installs Miniaturist and opens it.
+1. Copy this line:
 
-```sh
-curl -fsSL https://github.com/Andymulb/miniaturist/releases/latest/download/install.sh | sh
-```
+   ```sh
+   curl -fsSL https://github.com/Andymulb/miniaturist/releases/latest/download/install.sh | sh
+   ```
+
+2. Open Terminal: press Command and Space, type "Terminal" and press Return.
+3. Paste the line with Command and V, and press Return. Miniaturist then opens in your browser.
+
+It needs no administrator password. To open it again later, type `miniaturist` in a new Terminal window.
 
 Terminal may say "Possible malware, Paste blocked", because the line comes from a web page. "Paste Anyway" goes on. [The script](scripts/install.sh) is short, so you can read it first. Don't load the archive by hand: macOS probably blocks it then, because Apple hasn't signed it.
 
